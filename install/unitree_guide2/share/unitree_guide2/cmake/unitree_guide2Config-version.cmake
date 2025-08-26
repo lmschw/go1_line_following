@@ -1,0 +1,1 @@
+/home/yingjie/go1_ws/build/unitree_guide2/ament_cmake_core/unitree_guide2Config-version.cmake

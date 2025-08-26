@@ -1,0 +1,145 @@
+[0.007s] Invoking command in '/home/yingjie/go1_ws/build/go1_gazebo': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/yingjie/go1_ws/src/unitree_ros2_sim/go1_sim/go1_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yingjie/go1_ws/install/go1_gazebo
+[0.059s] -- The C compiler identification is GNU 11.4.0
+[0.095s] -- The CXX compiler identification is GNU 11.4.0
+[0.102s] -- Detecting C compiler ABI info
+[0.145s] -- Detecting C compiler ABI info - done
+[0.150s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.150s] -- Detecting C compile features
+[0.151s] -- Detecting C compile features - done
+[0.153s] -- Detecting CXX compiler ABI info
+[0.201s] -- Detecting CXX compiler ABI info - done
+[0.205s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.205s] -- Detecting CXX compile features
+[0.206s] -- Detecting CXX compile features - done
+[0.214s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.306s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.356s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.382s] -- Found rclpy: 3.3.16 (/opt/ros/humble/share/rclpy/cmake)
+[0.382s] -- Found gazebo_ros: 3.9.0 (/home/yingjie/go1_ws/install/gazebo_ros/share/gazebo_ros/cmake)
+[0.424s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.428s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.436s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.447s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.462s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.500s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.503s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.563s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.580s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.604s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.611s] -- Looking for pthread.h
+[0.655s] -- Looking for pthread.h - found
+[0.655s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.697s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.698s] -- Found Threads: TRUE  
+[0.747s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[0.747s] -- Checking for module 'bullet>=2.82'
+[0.755s] --   Found bullet, version 3.05
+[0.817s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[0.844s] -- Found assimp: /usr/include (found version "5.2.0") 
+[0.861s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[0.881s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[0.894s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[0.898s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.903s] -- Searching for dependencies of ignition-math6
+[0.905s] -- Looking for OGRE...
+[0.905s] -- OGRE_PREFIX_WATCH changed.
+[0.908s] -- Checking for module 'OGRE'
+[0.916s] --   Found OGRE, version 1.9.0
+[0.934s] -- Found Ogre Ghadamon (1.9.0)
+[0.938s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[0.944s] -- Looking for OGRE_Paging...
+[0.947s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[0.947s] -- Looking for OGRE_Terrain...
+[0.950s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[0.950s] -- Looking for OGRE_Property...
+[0.953s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[0.953s] -- Looking for OGRE_RTShaderSystem...
+[0.956s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[0.956s] -- Looking for OGRE_Volume...
+[0.959s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[0.959s] -- Looking for OGRE_Overlay...
+[0.962s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[1.028s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.030s] -- Looking for ignition-transport8 -- found version 8.2.1
+[1.030s] -- Searching for dependencies of ignition-transport8
+[1.040s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[1.046s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.049s] -- Checking for module 'libzmq >= 4'
+[1.058s] --   Found libzmq , version 4.3.4
+[1.078s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[1.082s] -- Checking for module 'uuid'
+[1.089s] --   Found uuid, version 2.37.2
+[1.106s] -- Found UUID: TRUE  
+[1.108s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.108s] -- Searching for dependencies of ignition-msgs5
+[1.119s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.122s] -- Checking for module 'tinyxml2'
+[1.129s] --   Found tinyxml2, version 9.0.0
+[1.149s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.150s] -- Looking for ignition-common3 -- found version 3.14.0
+[1.151s] -- Searching for dependencies of ignition-common3
+[1.151s] -- Looking for dlfcn.h - found
+[1.151s] -- Looking for libdl - found
+[1.152s] -- Found DL: TRUE  
+[1.159s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[1.160s] -- Searching for <ignition-common3> component [graphics]
+[1.161s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[1.162s] -- Searching for dependencies of ignition-common3-graphics
+[1.162s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.164s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[1.164s] -- Searching for dependencies of ignition-fuel_tools4
+[1.206s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[1.213s] -- Checking for module 'jsoncpp'
+[1.220s] --   Found jsoncpp, version 1.9.5
+[1.238s] -- Found JSONCPP: TRUE  
+[1.242s] -- Checking for module 'libzip'
+[1.249s] --   Found libzip, version 1.7.3
+[1.267s] -- Found ZIP: TRUE  
+[1.267s] -- Looking for ignition-common3 -- found version 3.14.0
+[1.267s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.267s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.270s] -- Gazebo version: 11.10
+[1.271s] -- Checking for module 'tbb'
+[1.278s] --   Found tbb, version 2021.5.0
+[1.298s] -- Found controller_manager: 2.49.0 (/opt/ros/humble/share/controller_manager/cmake)
+[1.450s] -- Found gazebo_ros2_control: 0.4.10 (/opt/ros/humble/share/gazebo_ros2_control/cmake)
+[1.468s] -- Found imu_sensor_broadcaster: 2.43.0 (/opt/ros/humble/share/imu_sensor_broadcaster/cmake)
+[1.492s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.500s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.555s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.556s] -- Added test 'lint_cmake' to check CMake code style
+[1.556s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.558s] -- Added test 'xmllint' to check XML markup files
+[1.560s] -- Configuring done
+[1.565s] -- Generating done
+[1.568s] -- Build files have been written to: /home/yingjie/go1_ws/build/go1_gazebo
+[1.577s] Invoked command in '/home/yingjie/go1_ws/build/go1_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/yingjie/go1_ws/src/unitree_ros2_sim/go1_sim/go1_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yingjie/go1_ws/install/go1_gazebo
+[1.578s] Invoking command in '/home/yingjie/go1_ws/build/go1_gazebo': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/yingjie/go1_ws/build/go1_gazebo -- -j16 -l16
+[1.604s] Invoked command in '/home/yingjie/go1_ws/build/go1_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/yingjie/go1_ws/build/go1_gazebo -- -j16 -l16
+[1.605s] Invoking command in '/home/yingjie/go1_ws/build/go1_gazebo': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/yingjie/go1_ws/build/go1_gazebo
+[1.609s] -- Install configuration: ""
+[1.609s] -- Execute custom install script
+[1.609s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//launch/controllers_go1.launch.py
+[1.614s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//launch/spawn_go1.launch.py
+[1.619s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//launch/start_world.launch.py
+[1.624s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/building_editor_models/stairs/model.config
+[1.628s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/building_editor_models/stairs/model.sdf
+[1.633s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/green_plane_world.world
+[1.638s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/simple_rooms.world
+[1.643s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/test_latest.world
+[1.648s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/ament_index/resource_index/package_run_dependencies/go1_gazebo
+[1.653s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/ament_index/resource_index/parent_prefix_path/go1_gazebo
+[1.658s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/environment/ament_prefix_path.sh
+[1.662s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/environment/ament_prefix_path.dsv
+[1.667s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/environment/path.sh
+[1.672s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/environment/path.dsv
+[1.676s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/local_setup.bash
+[1.681s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/local_setup.sh
+[1.685s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/local_setup.zsh
+[1.690s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/local_setup.dsv
+[1.695s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/package.dsv
+[1.699s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/ament_index/resource_index/packages/go1_gazebo
+[1.704s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/cmake/go1_gazeboConfig.cmake
+[1.708s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/cmake/go1_gazeboConfig-version.cmake
+[1.713s] -- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/package.xml
+[1.720s] Invoked command in '/home/yingjie/go1_ws/build/go1_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/yingjie/go1_ws/build/go1_gazebo

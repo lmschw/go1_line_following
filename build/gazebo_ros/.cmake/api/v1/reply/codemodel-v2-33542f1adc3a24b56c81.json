@@ -1,0 +1,419 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-cfb191552c7d1ec26568.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						34
+					]
+				},
+				{
+					"build" : "test",
+					"childIndexes" : 
+					[
+						2
+					],
+					"jsonFile" : "directory-test-451c0598f41488bb20b9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.2"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "test",
+					"targetIndexes" : 
+					[
+						2,
+						3,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33
+					]
+				},
+				{
+					"build" : "gtest",
+					"jsonFile" : "directory-gtest-a2408fe1a73b92c5e636.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "/opt/ros/humble/src/gtest_vendor",
+					"targetIndexes" : 
+					[
+						14,
+						15
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "gazebo_ros",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "gtest",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_scripts_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_scripts_egg-8070ea12d25a69e33cd1.json",
+					"name" : "ament_cmake_python_build_scripts_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_scripts::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_scripts-4b6db98db186e508cc07.json",
+					"name" : "ament_cmake_python_symlink_scripts",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "args_init::@36f028580bb02cc8272a",
+					"jsonFile" : "target-args_init-2466821e2323b27da7e9.json",
+					"name" : "args_init",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "create_node_without_init::@36f028580bb02cc8272a",
+					"jsonFile" : "target-create_node_without_init-ef048e32dcc9a8a1f8fe.json",
+					"name" : "create_node_without_init",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_ros_eol_gui::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_ros_eol_gui-983790cefd245a755c65.json",
+					"name" : "gazebo_ros_eol_gui",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_ros_eol_gui_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_ros_eol_gui_autogen-d7846cf394f68d5e9afe.json",
+					"name" : "gazebo_ros_eol_gui_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_ros_factory::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_ros_factory-7cd78fa3a94e6d8e0ae2.json",
+					"name" : "gazebo_ros_factory",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_ros_force_system::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_ros_force_system-d3509baeb5df3232b83e.json",
+					"name" : "gazebo_ros_force_system",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_ros_init::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_ros_init-0b32b8a63eaf7039eda7.json",
+					"name" : "gazebo_ros_init",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_ros_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_ros_node-3cac7b9288c9ac938597.json",
+					"name" : "gazebo_ros_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_ros_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_ros_properties-b6f9377a68098fdf3717.json",
+					"name" : "gazebo_ros_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_ros_state::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_ros_state-93324a973733efe0c37e.json",
+					"name" : "gazebo_ros_state",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_ros_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_ros_uninstall-277dcf55720ec1973734.json",
+					"name" : "gazebo_ros_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_ros_utils::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_ros_utils-cc9ec5c15593719e19e6.json",
+					"name" : "gazebo_ros_utils",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "gtest::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest-56f501a449a17472e16d.json",
+					"name" : "gtest",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "gtest_main::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest_main-bd7c4723b1d12a7324b1.json",
+					"name" : "gtest_main",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "mock_gazebo_ros_factory::@36f028580bb02cc8272a",
+					"jsonFile" : "target-mock_gazebo_ros_factory-adf16897c12c4dad1d73.json",
+					"name" : "mock_gazebo_ros_factory",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "mock_robot_state_publisher::@36f028580bb02cc8272a",
+					"jsonFile" : "target-mock_robot_state_publisher-6307000d953aae797c57.json",
+					"name" : "mock_robot_state_publisher",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "multiple_nodes::@36f028580bb02cc8272a",
+					"jsonFile" : "target-multiple_nodes-e9b7f0ba95123f469d0d.json",
+					"name" : "multiple_nodes",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ros_world_plugin::@36f028580bb02cc8272a",
+					"jsonFile" : "target-ros_world_plugin-2968ba4ecfa4af910267.json",
+					"name" : "ros_world_plugin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "sdf_node::@36f028580bb02cc8272a",
+					"jsonFile" : "target-sdf_node-245acbbfc4e5c9165850.json",
+					"name" : "sdf_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_conversions::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_conversions-413eec11af00bc112d39.json",
+					"name" : "test_conversions",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_gazebo_ros_factory::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_gazebo_ros_factory-91fef288b75ffeae5dbc.json",
+					"name" : "test_gazebo_ros_factory",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_gazebo_ros_init::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_gazebo_ros_init-b59ea36eea41371b7291.json",
+					"name" : "test_gazebo_ros_init",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_gazebo_ros_joint_effort::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_gazebo_ros_joint_effort-411e57f16c4c1a9f8f59.json",
+					"name" : "test_gazebo_ros_joint_effort",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_gazebo_ros_link_wrench::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_gazebo_ros_link_wrench-5b97082b62a497286bf8.json",
+					"name" : "test_gazebo_ros_link_wrench",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_gazebo_ros_properties::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_gazebo_ros_properties-c004cc4befc3301455de.json",
+					"name" : "test_gazebo_ros_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_gazebo_ros_state::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_gazebo_ros_state-fb950311a6918a4974ae.json",
+					"name" : "test_gazebo_ros_state",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_node::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_node-26e8411ca4f9aed7fe15.json",
+					"name" : "test_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_plugins::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_plugins-9a32ebda6583cf257920.json",
+					"name" : "test_plugins",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_qos::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_qos-df15a64a0be56b59cc7f.json",
+					"name" : "test_qos",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_reject_duplicate_nodes::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_reject_duplicate_nodes-72572b20cd83fd5885d5.json",
+					"name" : "test_reject_duplicate_nodes",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_sim_time::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_sim_time-1bd803e21968c7e09141.json",
+					"name" : "test_sim_time",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_utils::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_utils-0701fb239a81f03fe7af.json",
+					"name" : "test_utils",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-2a6195bf95ec108aa67b.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/yingjie/go1_ws/build/gazebo_ros",
+		"source" : "/home/yingjie/go1_ws/src/gazebo_ros_pkgs-ros2/gazebo_ros"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

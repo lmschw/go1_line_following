@@ -1,0 +1,33 @@
+[0.585s] Invoking command in '/home/yingjie/go1_ws/build/go1_navigation': PYTHONPATH=/home/yingjie/go1_ws/build/go1_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yingjie/go1_ws/install/go1_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yingjie/go1_ws/build/go1_navigation/build --no-deps symlink_data
+[0.743s] running develop
+[0.840s] running egg_info
+[0.840s] creating go1_navigation.egg-info
+[0.840s] writing go1_navigation.egg-info/PKG-INFO
+[0.841s] writing dependency_links to go1_navigation.egg-info/dependency_links.txt
+[0.841s] writing entry points to go1_navigation.egg-info/entry_points.txt
+[0.841s] writing requirements to go1_navigation.egg-info/requires.txt
+[0.841s] writing top-level names to go1_navigation.egg-info/top_level.txt
+[0.841s] writing manifest file 'go1_navigation.egg-info/SOURCES.txt'
+[0.842s] reading manifest file 'go1_navigation.egg-info/SOURCES.txt'
+[0.843s] writing manifest file 'go1_navigation.egg-info/SOURCES.txt'
+[0.843s] running build_ext
+[0.843s] Creating /home/yingjie/go1_ws/install/go1_navigation/lib/python3.10/site-packages/go1-navigation.egg-link (link to .)
+[0.844s] Installing nav_tf_publisher script to /home/yingjie/go1_ws/install/go1_navigation/lib/go1_navigation
+[0.844s] Installing static_map_publisher script to /home/yingjie/go1_ws/install/go1_navigation/lib/go1_navigation
+[0.844s] 
+[0.844s] Installed /home/yingjie/go1_ws/build/go1_navigation
+[0.844s] running symlink_data
+[0.844s] creating /home/yingjie/go1_ws/install/go1_navigation/share/ament_index
+[0.844s] creating /home/yingjie/go1_ws/install/go1_navigation/share/ament_index/resource_index
+[0.844s] creating /home/yingjie/go1_ws/install/go1_navigation/share/ament_index/resource_index/packages
+[0.844s] symbolically linking /home/yingjie/go1_ws/build/go1_navigation/resource/go1_navigation -> /home/yingjie/go1_ws/install/go1_navigation/share/ament_index/resource_index/packages
+[0.844s] symbolically linking /home/yingjie/go1_ws/build/go1_navigation/package.xml -> /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation
+[0.844s] symbolically linking /home/yingjie/go1_ws/build/go1_navigation/launch/navigation.launch.py -> /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation
+[0.844s] creating /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/params
+[0.844s] symbolically linking /home/yingjie/go1_ws/build/go1_navigation/params/nav2_params.yaml -> /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/params
+[0.844s] creating /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/xml
+[0.844s] symbolically linking /home/yingjie/go1_ws/build/go1_navigation/xml/go1_bt.xml -> /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/xml
+[0.844s] creating /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/map
+[0.844s] symbolically linking /home/yingjie/go1_ws/build/go1_navigation/map/map.yaml -> /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/map
+[0.844s] symbolically linking /home/yingjie/go1_ws/build/go1_navigation/map/map.pgm -> /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/map
+[0.872s] Invoked command in '/home/yingjie/go1_ws/build/go1_navigation' returned '0': PYTHONPATH=/home/yingjie/go1_ws/build/go1_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yingjie/go1_ws/install/go1_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yingjie/go1_ws/build/go1_navigation/build --no-deps symlink_data

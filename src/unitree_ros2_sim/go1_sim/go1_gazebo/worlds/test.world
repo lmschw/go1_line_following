@@ -1,0 +1,193 @@
+<?xml version="1.0" ?>
+<sdf version="1.7">
+  <world name="black_line_world">
+  	<plugin name="gazebo_ros_state" filename="libgazebo_ros_state.so">
+  	<plugin name="set_entity_state" filename="libgazebo_ros_set_entity_state.so"/>
+
+      <ros>
+        <namespace>/demo</namespace>
+        <argument>model_states:=model_states_demo</argument>
+      </ros>
+      <update_rate>1.0</update_rate>
+    </plugin>
+
+
+
+
+    <include>
+      <uri>model://yellow_ground</uri>
+      <pose>0 0 0.01 0 0 0</pose> <!-- 位置和姿态 -->
+    </include>
+    <include>
+      <uri>model://black_line</uri>
+      <pose>0.5 0 0.02 0 0 0</pose> <!-- 位置和姿态 -->
+    </include>
+
+
+
+    <!-- 光源 -->
+<light type="directional" name="sun">
+  <cast_shadows>true</cast_shadows>
+  <pose>0 0 10 0 0 0</pose>
+  <diffuse>1 1 1 1</diffuse>
+  <specular>0.1 0.1 0.1 1</specular>
+  <direction>-0.5 0.5 -1</direction>
+</light>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- 物理参数 -->
+    <physics type="ode">
+      <gravity>0 0 -9.8</gravity> <!-- ✅ 移动到 physics 中 -->
+      <max_step_size>0.001</max_step_size>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+
+  </world>
+</sdf>
+

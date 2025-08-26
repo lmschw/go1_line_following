@@ -1,0 +1,1 @@
+/home/yingjie/go1_ws/src/gazebo_ros_pkgs-ros2/gazebo_ros/scripts/gazebo_ros_paths.py

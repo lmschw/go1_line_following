@@ -1,0 +1,1 @@
+/home/yingjie/go1_ws/src/gazebo_ros_pkgs-ros2/gazebo_ros/launch/spawn_entity_demo.launch.py

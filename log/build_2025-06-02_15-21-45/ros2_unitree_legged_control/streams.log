@@ -1,0 +1,93 @@
+[0.007s] Invoking command in '/home/yingjie/go1_ws/build/ros2_unitree_legged_control': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/yingjie/go1_ws/src/unitree_ros2_sim/ros2_unitree_legged_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yingjie/go1_ws/install/ros2_unitree_legged_control
+[0.056s] -- The CXX compiler identification is GNU 11.4.0
+[0.061s] -- Detecting CXX compiler ABI info
+[0.123s] -- Detecting CXX compiler ABI info - done
+[0.132s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.133s] -- Detecting CXX compile features
+[0.133s] -- Detecting CXX compile features - done
+[0.135s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.239s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.290s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.316s] -- Found ros2_unitree_legged_msgs: 0.4.0 (/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/share/ros2_unitree_legged_msgs/cmake)
+[0.341s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.344s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.350s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.360s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.372s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.382s] -- Found control_toolbox: 3.6.0 (/opt/ros/humble/share/control_toolbox/cmake)
+[0.432s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.434s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.501s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.520s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.550s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.558s] -- Looking for C++ include pthread.h
+[0.643s] -- Looking for C++ include pthread.h - found
+[0.643s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.726s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.726s] -- Found Threads: TRUE  
+[0.921s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[0.930s] -- Found controller_interface: 2.49.0 (/opt/ros/humble/share/controller_interface/cmake)
+[1.010s] -- Configuring done
+[1.030s] -- Generating done
+[1.034s] -- Build files have been written to: /home/yingjie/go1_ws/build/ros2_unitree_legged_control
+[1.042s] Invoked command in '/home/yingjie/go1_ws/build/ros2_unitree_legged_control' returned '0': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/yingjie/go1_ws/src/unitree_ros2_sim/ros2_unitree_legged_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yingjie/go1_ws/install/ros2_unitree_legged_control
+[1.043s] Invoking command in '/home/yingjie/go1_ws/build/ros2_unitree_legged_control': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/yingjie/go1_ws/build/ros2_unitree_legged_control -- -j16 -l16
+[1.078s] [ 25%] [34m[1mRunning `/opt/ros/humble/bin/generate_parameter_library_cpp /home/yingjie/go1_ws/build/ros2_unitree_legged_control/include/ros2_unitree_legged_control/ros2_unitree_legged_control_parameters.hpp /home/yingjie/go1_ws/src/unitree_ros2_sim/ros2_unitree_legged_controller/src/ros2_unitree_legged_control.yaml `[0m
+[1.266s] [ 50%] [34m[1mCreating deprecated header file /home/yingjie/go1_ws/build/ros2_unitree_legged_control/include/ros2_unitree_legged_control_parameters.hpp[0m
+[1.298s] [ 50%] Built target ros2_unitree_legged_control_parameters
+[1.313s] [ 75%] [32mBuilding CXX object CMakeFiles/ros2_unitree_legged_control.dir/src/ros2_unitree_legged_control.cpp.o[0m
+[9.557s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/ros2_unitree_legged_controller/include/ros2_unitree_legged_control/ros2_unitree_legged_control.hpp:30[m[K,
+[9.557s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/ros2_unitree_legged_controller/src/ros2_unitree_legged_control.cpp:21[m[K:
+[9.557s] [01m[K/home/yingjie/go1_ws/build/ros2_unitree_legged_control/include/ros2_unitree_legged_control_parameters.hpp:1:184:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: #include "ros2_unitree_legged_control_parameters.hpp" is deprecated. Use #include <ros2_unitree_legged_control/ros2_unitree_legged_control_parameters.hpp> instead.[m[K’
+[9.558s]     1 | e_legged_control/ros2_unitree_legged_control_parameters.hpp> instead."[01;36m[K)[m[K
+[9.558s]       |                                                                       [01;36m[K^[m[K
+[9.558s] 
+[11.334s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/ros2_unitree_legged_controller/src/ros2_unitree_legged_control.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::CallbackReturn ros2_unitree_legged_control::UnitreeLeggedController::on_configure(const rclcpp_lifecycle::State&)[m[K’:
+[11.334s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/ros2_unitree_legged_controller/src/ros2_unitree_legged_control.cpp:119:35:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.335s]   119 |   [01;35m[Kconst rclcpp_lifecycle::State & previous_state[m[K)
+[11.335s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[11.353s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/ros2_unitree_legged_controller/src/ros2_unitree_legged_control.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::CallbackReturn ros2_unitree_legged_control::UnitreeLeggedController::on_activate(const rclcpp_lifecycle::State&)[m[K’:
+[11.353s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/ros2_unitree_legged_controller/src/ros2_unitree_legged_control.cpp:167:35:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.354s]   167 |   [01;35m[Kconst rclcpp_lifecycle::State & previous_state[m[K)
+[11.354s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[11.356s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/ros2_unitree_legged_controller/src/ros2_unitree_legged_control.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::return_type ros2_unitree_legged_control::UnitreeLeggedController::update(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[11.356s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/ros2_unitree_legged_controller/src/ros2_unitree_legged_control.cpp:214:24:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktime[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.356s]   214 |   [01;35m[Kconst rclcpp::Time & time[m[K, const rclcpp::Duration & period)
+[11.356s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[20.924s] [100%] [32m[1mLinking CXX shared library libros2_unitree_legged_control.so[0m
+[21.362s] [100%] Built target ros2_unitree_legged_control
+[21.370s] Invoked command in '/home/yingjie/go1_ws/build/ros2_unitree_legged_control' returned '0': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/yingjie/go1_ws/build/ros2_unitree_legged_control -- -j16 -l16
+[21.371s] Invoking command in '/home/yingjie/go1_ws/build/ros2_unitree_legged_control': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/yingjie/go1_ws/build/ros2_unitree_legged_control
+[21.376s] -- Install configuration: ""
+[21.376s] -- Execute custom install script
+[21.376s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/include/ros2_unitree_legged_control/ros2_unitree_legged_control_parameters.hpp
+[21.384s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control//ros2_unitree_legged_control.xml
+[21.390s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/include/ros2_unitree_legged_control/ros2_unitree_legged_control/ros2_unitree_legged_control.hpp
+[21.395s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/include/ros2_unitree_legged_control/ros2_unitree_legged_control/unitree_joint_control_tool.h
+[21.401s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/include/ros2_unitree_legged_control/ros2_unitree_legged_control/visibility_control.h
+[21.407s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/environment/library_path.sh
+[21.412s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/environment/library_path.dsv
+[21.419s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ament_index/resource_index/package_run_dependencies/ros2_unitree_legged_control
+[21.425s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ament_index/resource_index/parent_prefix_path/ros2_unitree_legged_control
+[21.431s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/environment/ament_prefix_path.sh
+[21.436s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/environment/ament_prefix_path.dsv
+[21.442s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/environment/path.sh
+[21.448s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/environment/path.dsv
+[21.454s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/local_setup.bash
+[21.460s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/local_setup.sh
+[21.466s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/local_setup.zsh
+[21.472s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/local_setup.dsv
+[21.478s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/package.dsv
+[21.484s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ament_index/resource_index/packages/ros2_unitree_legged_control
+[21.490s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ament_index/resource_index/controller_interface__pluginlib__plugin/ros2_unitree_legged_control
+[21.496s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/cmake/ament_cmake_export_dependencies-extras.cmake
+[21.502s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/cmake/ament_cmake_export_libraries-extras.cmake
+[21.508s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/cmake/ament_cmake_export_targets-extras.cmake
+[21.514s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/cmake/ros2_unitree_legged_controlConfig.cmake
+[21.520s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/cmake/ros2_unitree_legged_controlConfig-version.cmake
+[21.526s] -- Symlinking: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/package.xml
+[21.532s] -- Installing: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib/ros2_unitree_legged_control/libros2_unitree_legged_control.so
+[21.536s] -- Set runtime path of "/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib/ros2_unitree_legged_control/libros2_unitree_legged_control.so" to "/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib"
+[21.536s] -- Installing: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/cmake/ros2_unitree_legged_controlExport.cmake
+[21.536s] -- Installing: /home/yingjie/go1_ws/install/ros2_unitree_legged_control/share/ros2_unitree_legged_control/cmake/ros2_unitree_legged_controlExport-noconfig.cmake
+[21.538s] Invoked command in '/home/yingjie/go1_ws/build/ros2_unitree_legged_control' returned '0': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/yingjie/go1_ws/build/ros2_unitree_legged_control

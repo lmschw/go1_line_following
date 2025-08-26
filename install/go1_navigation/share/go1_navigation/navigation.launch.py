@@ -1,0 +1,1 @@
+/home/yingjie/go1_ws/build/go1_navigation/launch/navigation.launch.py

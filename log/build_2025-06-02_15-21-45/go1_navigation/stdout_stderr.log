@@ -1,0 +1,31 @@
+running develop
+running egg_info
+creating go1_navigation.egg-info
+writing go1_navigation.egg-info/PKG-INFO
+writing dependency_links to go1_navigation.egg-info/dependency_links.txt
+writing entry points to go1_navigation.egg-info/entry_points.txt
+writing requirements to go1_navigation.egg-info/requires.txt
+writing top-level names to go1_navigation.egg-info/top_level.txt
+writing manifest file 'go1_navigation.egg-info/SOURCES.txt'
+reading manifest file 'go1_navigation.egg-info/SOURCES.txt'
+writing manifest file 'go1_navigation.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/yingjie/go1_ws/install/go1_navigation/lib/python3.10/site-packages/go1-navigation.egg-link (link to .)
+Installing nav_tf_publisher script to /home/yingjie/go1_ws/install/go1_navigation/lib/go1_navigation
+Installing static_map_publisher script to /home/yingjie/go1_ws/install/go1_navigation/lib/go1_navigation
+
+Installed /home/yingjie/go1_ws/build/go1_navigation
+running symlink_data
+creating /home/yingjie/go1_ws/install/go1_navigation/share/ament_index
+creating /home/yingjie/go1_ws/install/go1_navigation/share/ament_index/resource_index
+creating /home/yingjie/go1_ws/install/go1_navigation/share/ament_index/resource_index/packages
+symbolically linking /home/yingjie/go1_ws/build/go1_navigation/resource/go1_navigation -> /home/yingjie/go1_ws/install/go1_navigation/share/ament_index/resource_index/packages
+symbolically linking /home/yingjie/go1_ws/build/go1_navigation/package.xml -> /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation
+symbolically linking /home/yingjie/go1_ws/build/go1_navigation/launch/navigation.launch.py -> /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation
+creating /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/params
+symbolically linking /home/yingjie/go1_ws/build/go1_navigation/params/nav2_params.yaml -> /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/params
+creating /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/xml
+symbolically linking /home/yingjie/go1_ws/build/go1_navigation/xml/go1_bt.xml -> /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/xml
+creating /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/map
+symbolically linking /home/yingjie/go1_ws/build/go1_navigation/map/map.yaml -> /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/map
+symbolically linking /home/yingjie/go1_ws/build/go1_navigation/map/map.pgm -> /home/yingjie/go1_ws/install/go1_navigation/share/go1_navigation/map

@@ -1,0 +1,3 @@
+[console_scripts]
+green_patch_follower = green_patch_follower.green_detector_navigator:main
+

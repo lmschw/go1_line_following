@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating green_patch_follower.egg-info
+writing green_patch_follower.egg-info/PKG-INFO
+writing dependency_links to green_patch_follower.egg-info/dependency_links.txt
+writing entry points to green_patch_follower.egg-info/entry_points.txt
+writing requirements to green_patch_follower.egg-info/requires.txt
+writing top-level names to green_patch_follower.egg-info/top_level.txt
+writing manifest file 'green_patch_follower.egg-info/SOURCES.txt'
+reading manifest file 'green_patch_follower.egg-info/SOURCES.txt'
+writing manifest file 'green_patch_follower.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/yingjie/go1_ws/install/green_patch_follower/lib/python3.10/site-packages/green-patch-follower.egg-link (link to .)
+Installing green_patch_follower script to /home/yingjie/go1_ws/install/green_patch_follower/lib/green_patch_follower
+
+Installed /home/yingjie/go1_ws/build/green_patch_follower
+running symlink_data
+creating /home/yingjie/go1_ws/install/green_patch_follower/share/ament_index
+creating /home/yingjie/go1_ws/install/green_patch_follower/share/ament_index/resource_index
+creating /home/yingjie/go1_ws/install/green_patch_follower/share/ament_index/resource_index/packages
+symbolically linking /home/yingjie/go1_ws/build/green_patch_follower/resource/green_patch_follower -> /home/yingjie/go1_ws/install/green_patch_follower/share/ament_index/resource_index/packages
+symbolically linking /home/yingjie/go1_ws/build/green_patch_follower/package.xml -> /home/yingjie/go1_ws/install/green_patch_follower/share/green_patch_follower

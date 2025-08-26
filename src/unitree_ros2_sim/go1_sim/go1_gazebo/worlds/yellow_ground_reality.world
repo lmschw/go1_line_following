@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="default">
+
+    <!-- 加载必要的物理参数和插件 -->
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- 移除默认的 ground_plane -->
+		<!--
+		<include>
+			<uri>model://ground_plane</uri>
+		</include>
+		-->
+
+
+    <!-- 加载你的带贴图的地面模型 -->
+    <include>
+      <uri>model://yellow_ground_minimal_model</uri>
+      <pose>0 0 0.01 0 0 0</pose> <!-- 位置和姿态 -->
+    </include>
+
+    <!-- 可选：添加摄像头观察场景 -->
+    <gui>
+      <camera name="user_camera">
+        <pose>0 -10 10 0.8 0 0</pose>
+        <view_controller>orbit</view_controller>
+      </camera>
+    </gui>
+
+  </world>
+</sdf>

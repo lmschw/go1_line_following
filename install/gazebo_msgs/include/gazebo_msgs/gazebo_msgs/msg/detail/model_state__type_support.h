@@ -1,0 +1,1 @@
+/home/yingjie/go1_ws/build/gazebo_msgs/rosidl_generator_c/gazebo_msgs/msg/detail/model_state__type_support.h

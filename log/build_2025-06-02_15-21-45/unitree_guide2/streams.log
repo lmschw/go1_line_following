@@ -1,0 +1,1188 @@
+[0.007s] Invoking command in '/home/yingjie/go1_ws/build/unitree_guide2': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yingjie/go1_ws/install/unitree_guide2
+[0.045s] -- The C compiler identification is GNU 11.4.0
+[0.087s] -- The CXX compiler identification is GNU 11.4.0
+[0.092s] -- Detecting C compiler ABI info
+[0.141s] -- Detecting C compiler ABI info - done
+[0.146s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.147s] -- Detecting C compile features
+[0.147s] -- Detecting C compile features - done
+[0.149s] -- Detecting CXX compiler ABI info
+[0.207s] -- Detecting CXX compiler ABI info - done
+[0.213s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.213s] -- Detecting CXX compile features
+[0.213s] -- Detecting CXX compile features - done
+[0.215s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.324s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.373s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.400s] -- Found rclpy: 3.3.16 (/opt/ros/humble/share/rclpy/cmake)
+[0.401s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.470s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  
+[0.473s] -- Found controller_manager: 2.49.0 (/opt/ros/humble/share/controller_manager/cmake)
+[0.514s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.518s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.525s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.534s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.547s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.712s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.715s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.735s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.772s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.774s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.785s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.788s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.794s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.802s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.809s] -- Looking for pthread.h
+[0.861s] -- Looking for pthread.h - found
+[0.861s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.913s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.914s] -- Found Threads: TRUE  
+[0.986s] -- Found joint_trajectory_controller: 2.43.0 (/opt/ros/humble/share/joint_trajectory_controller/cmake)
+[1.033s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[1.042s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[1.043s] -- Checking for module 'bullet>=2.82'
+[1.052s] --   Found bullet, version 3.05
+[1.133s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[1.173s] -- Found assimp: /usr/include (found version "5.2.0") 
+[1.190s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[1.224s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[1.247s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[1.253s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.261s] -- Searching for dependencies of ignition-math6
+[1.263s] -- Looking for OGRE...
+[1.264s] -- OGRE_PREFIX_WATCH changed.
+[1.268s] -- Checking for module 'OGRE'
+[1.280s] --   Found OGRE, version 1.9.0
+[1.306s] -- Found Ogre Ghadamon (1.9.0)
+[1.311s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[1.319s] -- Looking for OGRE_Paging...
+[1.323s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[1.323s] -- Looking for OGRE_Terrain...
+[1.327s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[1.328s] -- Looking for OGRE_Property...
+[1.332s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[1.332s] -- Looking for OGRE_RTShaderSystem...
+[1.336s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[1.336s] -- Looking for OGRE_Volume...
+[1.340s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[1.340s] -- Looking for OGRE_Overlay...
+[1.344s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[1.437s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.439s] -- Looking for ignition-transport8 -- found version 8.2.1
+[1.439s] -- Searching for dependencies of ignition-transport8
+[1.452s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[1.460s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.465s] -- Checking for module 'libzmq >= 4'
+[1.478s] --   Found libzmq , version 4.3.4
+[1.509s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[1.515s] -- Checking for module 'uuid'
+[1.527s] --   Found uuid, version 2.37.2
+[1.550s] -- Found UUID: TRUE  
+[1.552s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.552s] -- Searching for dependencies of ignition-msgs5
+[1.567s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.572s] -- Checking for module 'tinyxml2'
+[1.582s] --   Found tinyxml2, version 9.0.0
+[1.609s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.611s] -- Looking for ignition-common3 -- found version 3.14.0
+[1.611s] -- Searching for dependencies of ignition-common3
+[1.612s] -- Looking for dlfcn.h - found
+[1.613s] -- Looking for libdl - found
+[1.615s] -- Found DL: TRUE  
+[1.627s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[1.628s] -- Searching for <ignition-common3> component [graphics]
+[1.631s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[1.631s] -- Searching for dependencies of ignition-common3-graphics
+[1.631s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.634s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[1.635s] -- Searching for dependencies of ignition-fuel_tools4
+[1.697s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[1.704s] -- Checking for module 'jsoncpp'
+[1.714s] --   Found jsoncpp, version 1.9.5
+[1.739s] -- Found JSONCPP: TRUE  
+[1.744s] -- Checking for module 'libzip'
+[1.755s] --   Found libzip, version 1.7.3
+[1.781s] -- Found ZIP: TRUE  
+[1.782s] -- Looking for ignition-common3 -- found version 3.14.0
+[1.782s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.782s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.786s] -- Gazebo version: 11.10
+[1.787s] -- Checking for module 'tbb'
+[1.800s] --   Found tbb, version 2021.5.0
+[1.826s] -- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)
+[1.835s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.836s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.836s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.921s] -- Found nav_msgs: 4.8.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.956s] -- Found ros2_unitree_legged_msgs: 0.4.0 (/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/share/ros2_unitree_legged_msgs/cmake)
+[2.003s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.004s] -- Configured cppcheck include dirs: /home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include
+[2.007s] -- Configured cppcheck exclude dirs and/or files: 
+[2.007s] -- Added test 'lint_cmake' to check CMake code style
+[2.011s] -- Added test 'uncrustify' to check C / C++ code style
+[2.011s] -- Configured uncrustify additional arguments: 
+[2.015s] -- Added test 'xmllint' to check XML markup files
+[2.015s] -- Configuring done
+[2.048s] -- Generating done
+[2.065s] -- Build files have been written to: /home/yingjie/go1_ws/build/unitree_guide2
+[2.119s] Invoked command in '/home/yingjie/go1_ws/build/unitree_guide2' returned '0': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yingjie/go1_ws/install/unitree_guide2
+[2.125s] Invoking command in '/home/yingjie/go1_ws/build/unitree_guide2': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/yingjie/go1_ws/build/unitree_guide2 -- -j16 -l16
+[2.256s] [  3%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/main.cpp.o[0m
+[2.261s] [  7%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/FSM/FSMState.cpp.o[0m
+[2.263s] [ 11%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/FSM/State_Passive.cpp.o[0m
+[2.264s] [ 14%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/FSM/FSM.cpp.o[0m
+[2.265s] [ 18%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/FSM/State_FixedStand.cpp.o[0m
+[2.268s] [ 22%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/FSM/State_FreeStand.cpp.o[0m
+[2.270s] [ 25%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/FSM/State_StepTest.cpp.o[0m
+[2.270s] [ 29%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/FSM/State_BalanceTest.cpp.o[0m
+[2.275s] [ 33%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/FSM/State_Trotting.cpp.o[0m
+[2.283s] [ 37%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/FSM/State_SwingTest.cpp.o[0m
+[2.284s] [ 40%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/Gait/GaitGenerator.cpp.o[0m
+[2.286s] [ 44%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/Gait/FeetEndCal.cpp.o[0m
+[2.296s] [ 48%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/FSM/State_move_base.cpp.o[0m
+[2.353s] [ 51%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/common/unitreeLeg.cpp.o[0m
+[2.353s] [ 55%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/Gait/WaveGenerator.cpp.o[0m
+[2.354s] [ 59%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/common/LowPassFilter.cpp.o[0m
+[2.882s] [ 62%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/common/unitreeRobot.cpp.o[0m
+[5.555s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[5.555s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[5.555s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[5.555s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Passive.h:7[m[K,
+[5.555s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_Passive.cpp:4[m[K:
+[5.555s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[5.555s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.555s]   278 |     std::string [01;35m[K_valueName[m[K;
+[5.555s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[5.555s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.555s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[5.556s]       |          [01;35m[K^~~~~~~~[m[K
+[5.556s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[5.556s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[5.556s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[5.556s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Passive.h:7[m[K,
+[5.556s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_Passive.cpp:4[m[K:
+[5.556s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.556s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[5.556s]       |     [01;35m[K^~~~~~[m[K
+[5.658s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[5.658s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[5.658s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[5.658s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Passive.h:7[m[K,
+[5.658s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_Passive.cpp:4[m[K:
+[5.658s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[5.658s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.658s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[5.659s]       |                       [01;35m[K~~~~~~^~~[m[K
+[5.847s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:9[m[K,
+[5.847s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/unitreeRobot.h:8[m[K,
+[5.847s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/common/unitreeRobot.cpp:4[m[K:
+[5.847s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[5.847s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.847s]   278 |     std::string [01;35m[K_valueName[m[K;
+[5.847s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[5.853s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.853s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[5.853s]       |          [01;35m[K^~~~~~~~[m[K
+[5.853s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:9[m[K,
+[5.853s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/unitreeRobot.h:8[m[K,
+[5.853s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/common/unitreeRobot.cpp:4[m[K:
+[5.853s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.853s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[5.854s]       |     [01;35m[K^~~~~~[m[K
+[5.926s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[5.926s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[5.926s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[5.927s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_SwingTest.h:7[m[K,
+[5.927s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_SwingTest.cpp:4[m[K:
+[5.927s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[5.927s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.927s]   278 |     std::string [01;35m[K_valueName[m[K;
+[5.927s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[5.927s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.927s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[5.927s]       |          [01;35m[K^~~~~~~~[m[K
+[5.927s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[5.927s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[5.927s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[5.927s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_SwingTest.h:7[m[K,
+[5.927s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_SwingTest.cpp:4[m[K:
+[5.928s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.928s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[5.928s]       |     [01;35m[K^~~~~~[m[K
+[6.039s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[6.039s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/unitreeRobot.h:8[m[K,
+[6.039s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/common/unitreeRobot.cpp:4[m[K:
+[6.039s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[6.039s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.039s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[6.039s]       |                       [01;35m[K~~~~~~^~~[m[K
+[6.127s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[6.127s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[6.127s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.127s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_SwingTest.h:7[m[K,
+[6.127s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_SwingTest.cpp:4[m[K:
+[6.127s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[6.127s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.127s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[6.128s]       |                       [01;35m[K~~~~~~^~~[m[K
+[6.248s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[6.248s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[6.248s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.248s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_BalanceTest.h:7[m[K,
+[6.248s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_BalanceTest.cpp:4[m[K:
+[6.248s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[6.253s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.253s]   278 |     std::string [01;35m[K_valueName[m[K;
+[6.253s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[6.253s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.253s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[6.253s]       |          [01;35m[K^~~~~~~~[m[K
+[6.254s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[6.254s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[6.254s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.254s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_BalanceTest.h:7[m[K,
+[6.254s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_BalanceTest.cpp:4[m[K:
+[6.254s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.254s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[6.254s]       |     [01;35m[K^~~~~~[m[K
+[6.300s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[6.300s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[6.300s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.300s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/FSMState.cpp:4[m[K:
+[6.300s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[6.300s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.301s]   278 |     std::string [01;35m[K_valueName[m[K;
+[6.301s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[6.301s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.301s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[6.301s]       |          [01;35m[K^~~~~~~~[m[K
+[6.301s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[6.301s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[6.301s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.301s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/FSMState.cpp:4[m[K:
+[6.301s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.301s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[6.301s]       |     [01;35m[K^~~~~~[m[K
+[6.377s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[6.377s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[6.377s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.377s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_FixedStand.h:7[m[K,
+[6.377s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_FixedStand.cpp:5[m[K:
+[6.377s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[6.377s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.378s]   278 |     std::string [01;35m[K_valueName[m[K;
+[6.378s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[6.378s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.378s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[6.378s]       |          [01;35m[K^~~~~~~~[m[K
+[6.378s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[6.378s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[6.378s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.378s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_FixedStand.h:7[m[K,
+[6.378s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_FixedStand.cpp:5[m[K:
+[6.378s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.378s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[6.378s]       |     [01;35m[K^~~~~~[m[K
+[6.379s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[6.379s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[6.379s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.379s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_BalanceTest.h:7[m[K,
+[6.379s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_BalanceTest.cpp:4[m[K:
+[6.379s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[6.379s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.379s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[6.379s]       |                       [01;35m[K~~~~~~^~~[m[K
+[6.539s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[6.539s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[6.539s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.539s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/FSMState.cpp:4[m[K:
+[6.539s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[6.539s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.539s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[6.540s]       |                       [01;35m[K~~~~~~^~~[m[K
+[6.595s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[6.595s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[6.595s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.595s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_FixedStand.h:7[m[K,
+[6.595s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_FixedStand.cpp:5[m[K:
+[6.595s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[6.595s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.596s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[6.596s]       |                       [01;35m[K~~~~~~^~~[m[K
+[6.873s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[6.874s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[6.874s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/FeetEndCal.h:7[m[K,
+[6.874s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/GaitGenerator.h:8[m[K,
+[6.874s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/Gait/GaitGenerator.cpp:4[m[K:
+[6.874s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[6.874s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.874s]   278 |     std::string [01;35m[K_valueName[m[K;
+[6.874s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[6.874s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.874s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[6.874s]       |          [01;35m[K^~~~~~~~[m[K
+[6.875s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[6.875s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[6.875s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/FeetEndCal.h:7[m[K,
+[6.875s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/GaitGenerator.h:8[m[K,
+[6.886s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/Gait/GaitGenerator.cpp:4[m[K:
+[6.886s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.886s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[6.886s]       |     [01;35m[K^~~~~~[m[K
+[6.886s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[6.886s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[6.886s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.886s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_StepTest.h:7[m[K,
+[6.886s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_StepTest.cpp:4[m[K:
+[6.886s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[6.887s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.887s]   278 |     std::string [01;35m[K_valueName[m[K;
+[6.887s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[6.887s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.887s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[6.887s]       |          [01;35m[K^~~~~~~~[m[K
+[6.887s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[6.887s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[6.887s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.887s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_StepTest.h:7[m[K,
+[6.887s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_StepTest.cpp:4[m[K:
+[6.887s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.887s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[6.888s]       |     [01;35m[K^~~~~~[m[K
+[6.907s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[6.907s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[6.907s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.907s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:8[m[K,
+[6.907s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/ControlFrame.h:7[m[K,
+[6.907s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/main.cpp:9[m[K:
+[6.907s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[6.907s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.907s]   278 |     std::string [01;35m[K_valueName[m[K;
+[6.908s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[6.916s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.916s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[6.916s]       |          [01;35m[K^~~~~~~~[m[K
+[6.916s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[6.916s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[6.916s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.916s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:8[m[K,
+[6.916s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/ControlFrame.h:7[m[K,
+[6.917s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/main.cpp:9[m[K:
+[6.917s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.917s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[6.917s]       |     [01;35m[K^~~~~~[m[K
+[6.994s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[6.994s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[6.994s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[6.995s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_StepTest.h:7[m[K,
+[6.995s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_StepTest.cpp:4[m[K:
+[6.995s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[6.995s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.995s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[6.995s]       |                       [01;35m[K~~~~~~^~~[m[K
+[7.038s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[7.038s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[7.038s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/FeetEndCal.h:7[m[K,
+[7.038s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/GaitGenerator.h:8[m[K,
+[7.038s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/Gait/GaitGenerator.cpp:4[m[K:
+[7.038s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[7.038s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[7.039s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[7.039s]       |                       [01;35m[K~~~~~~^~~[m[K
+[7.067s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[7.067s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[7.067s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.067s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:8[m[K,
+[7.067s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/ControlFrame.h:7[m[K,
+[7.067s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/main.cpp:9[m[K:
+[7.067s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[7.067s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[7.067s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[7.067s]       |                       [01;35m[K~~~~~~^~~[m[K
+[7.162s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[7.162s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[7.162s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.162s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Trotting.h:7[m[K,
+[7.162s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_Trotting.cpp:4[m[K:
+[7.162s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[7.162s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.162s]   278 |     std::string [01;35m[K_valueName[m[K;
+[7.163s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[7.163s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.163s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[7.163s]       |          [01;35m[K^~~~~~~~[m[K
+[7.163s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[7.163s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[7.163s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.163s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Trotting.h:7[m[K,
+[7.163s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_Trotting.cpp:4[m[K:
+[7.163s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.163s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[7.163s]       |     [01;35m[K^~~~~~[m[K
+[7.227s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[7.227s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[7.227s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.227s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Trotting.h:7[m[K,
+[7.227s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_move_base.h:37[m[K,
+[7.227s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_move_base.cpp:47[m[K:
+[7.227s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[7.227s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.227s]   278 |     std::string [01;35m[K_valueName[m[K;
+[7.227s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[7.229s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.229s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[7.229s]       |          [01;35m[K^~~~~~~~[m[K
+[7.229s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[7.229s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[7.229s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.229s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Trotting.h:7[m[K,
+[7.229s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_move_base.h:37[m[K,
+[7.229s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_move_base.cpp:47[m[K:
+[7.229s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.230s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[7.230s]       |     [01;35m[K^~~~~~[m[K
+[7.262s] [ 66%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/control/BalanceCtrl.cpp.o[0m
+[7.351s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[7.351s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[7.351s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.352s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_FreeStand.h:7[m[K,
+[7.352s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_FreeStand.cpp:4[m[K:
+[7.352s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[7.352s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.352s]   278 |     std::string [01;35m[K_valueName[m[K;
+[7.352s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[7.352s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.352s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[7.352s]       |          [01;35m[K^~~~~~~~[m[K
+[7.352s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[7.352s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[7.352s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.352s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_FreeStand.h:7[m[K,
+[7.352s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_FreeStand.cpp:4[m[K:
+[7.352s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.353s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[7.353s]       |     [01;35m[K^~~~~~[m[K
+[7.364s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[7.364s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[7.364s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.364s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Trotting.h:7[m[K,
+[7.364s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_Trotting.cpp:4[m[K:
+[7.364s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[7.364s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[7.365s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[7.365s]       |                       [01;35m[K~~~~~~^~~[m[K
+[7.434s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[7.434s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[7.434s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.434s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Trotting.h:7[m[K,
+[7.434s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_move_base.h:37[m[K,
+[7.434s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_move_base.cpp:47[m[K:
+[7.434s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[7.435s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[7.435s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[7.435s]       |                       [01;35m[K~~~~~~^~~[m[K
+[7.580s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[7.580s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[7.580s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.580s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_FreeStand.h:7[m[K,
+[7.580s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_FreeStand.cpp:4[m[K:
+[7.580s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[7.580s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[7.580s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[7.581s]       |                       [01;35m[K~~~~~~^~~[m[K
+[7.634s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[7.635s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[7.635s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/FeetEndCal.h:7[m[K,
+[7.635s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/Gait/FeetEndCal.cpp:4[m[K:
+[7.635s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[7.635s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.635s]   278 |     std::string [01;35m[K_valueName[m[K;
+[7.635s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[7.635s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.635s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[7.635s]       |          [01;35m[K^~~~~~~~[m[K
+[7.635s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[7.635s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[7.635s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/FeetEndCal.h:7[m[K,
+[7.636s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/Gait/FeetEndCal.cpp:4[m[K:
+[7.636s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.636s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[7.636s]       |     [01;35m[K^~~~~~[m[K
+[7.652s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[7.652s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[7.652s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.652s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:8[m[K,
+[7.652s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/FSM.cpp:4[m[K:
+[7.652s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[7.652s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.652s]   278 |     std::string [01;35m[K_valueName[m[K;
+[7.652s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[7.652s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.652s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[7.653s]       |          [01;35m[K^~~~~~~~[m[K
+[7.653s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[7.653s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[7.653s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.653s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:8[m[K,
+[7.653s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/FSM.cpp:4[m[K:
+[7.653s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[7.653s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[7.653s]       |     [01;35m[K^~~~~~[m[K
+[7.843s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[7.843s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[7.843s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/FeetEndCal.h:7[m[K,
+[7.843s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/Gait/FeetEndCal.cpp:4[m[K:
+[7.844s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[7.844s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[7.844s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[7.844s]       |                       [01;35m[K~~~~~~^~~[m[K
+[7.872s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[7.872s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[7.872s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[7.873s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:8[m[K,
+[7.873s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/FSM.cpp:4[m[K:
+[7.873s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[7.873s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[7.873s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[7.873s]       |                       [01;35m[K~~~~~~^~~[m[K
+[9.170s] [ 70%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/control/ControlFrame.cpp.o[0m
+[10.335s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:9[m[K,
+[10.335s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/unitreeRobot.h:8[m[K,
+[10.335s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/BalanceCtrl.h:9[m[K,
+[10.335s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/BalanceCtrl.cpp:4[m[K:
+[10.335s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[10.335s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[10.335s]   278 |     std::string [01;35m[K_valueName[m[K;
+[10.335s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[10.336s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[10.336s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[10.336s]       |          [01;35m[K^~~~~~~~[m[K
+[10.336s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:9[m[K,
+[10.336s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/unitreeRobot.h:8[m[K,
+[10.336s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/BalanceCtrl.h:9[m[K,
+[10.336s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/BalanceCtrl.cpp:4[m[K:
+[10.336s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[10.336s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[10.336s]       |     [01;35m[K^~~~~~[m[K
+[10.471s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[10.471s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/unitreeRobot.h:8[m[K,
+[10.471s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/BalanceCtrl.h:9[m[K,
+[10.471s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/BalanceCtrl.cpp:4[m[K:
+[10.471s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[10.471s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[10.471s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[10.472s]       |                       [01;35m[K~~~~~~^~~[m[K
+[10.720s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/BalanceCtrl.cpp:4[m[K:
+[10.720s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/BalanceCtrl.h:[m[K In constructor ‘[01m[KBalanceCtrl::BalanceCtrl(double, Mat3, Mat6, double, double)[m[K’:
+[10.720s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/BalanceCtrl.h:36:12:[m[K [01;35m[Kwarning: [m[K‘[01m[KBalanceCtrl::_mass[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[10.720s]    36 |     double [01;35m[K_mass[m[K, _alpha, _beta, _fricRatio;
+[10.720s]       |            [01;35m[K^~~~~[m[K
+[10.721s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/BalanceCtrl.h:31:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KMat3 BalanceCtrl::_Ib[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[10.721s]    31 |     Mat3 [01;35m[K_Ib[m[K;
+[10.721s]       |          [01;35m[K^~~[m[K
+[10.721s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/BalanceCtrl.cpp:8:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[10.721s]     8 | [01;35m[KBalanceCtrl[m[K::BalanceCtrl(double mass, Mat3 Ib, Mat6 S, double alpha, double beta)
+[10.721s]       | [01;35m[K^~~~~~~~~~~[m[K
+[10.721s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/BalanceCtrl.cpp:4[m[K:
+[10.721s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/BalanceCtrl.h:31:10:[m[K [01;35m[Kwarning: [m[K‘[01m[KBalanceCtrl::_Ib[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[10.721s]    31 |     Mat3 [01;35m[K_Ib[m[K;
+[10.721s]       |          [01;35m[K^~~[m[K
+[10.721s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/BalanceCtrl.h:30:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KMat6 BalanceCtrl::_S[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[10.721s]    30 |     Mat6 [01;35m[K_S[m[K;
+[10.721s]       |          [01;35m[K^~[m[K
+[10.722s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/BalanceCtrl.cpp:8:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[10.722s]     8 | [01;35m[KBalanceCtrl[m[K::BalanceCtrl(double mass, Mat3 Ib, Mat6 S, double alpha, double beta)
+[10.722s]       | [01;35m[K^~~~~~~~~~~[m[K
+[10.740s] [ 74%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/control/Estimator.cpp.o[0m
+[11.177s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/BalanceCtrl.cpp:[m[K In member function ‘[01m[Kvoid BalanceCtrl::calMatrixA(Vec34, RotMat, VecInt4)[m[K’:
+[11.177s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/BalanceCtrl.cpp:63:68:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcontact[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.177s]    63 | void BalanceCtrl::calMatrixA(Vec34 feetPos2B, RotMat rotM, [01;35m[KVecInt4 contact[m[K){
+[11.177s]       |                                                            [01;35m[K~~~~~~~~^~~~~~~[m[K
+[11.432s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/BalanceCtrl.cpp:[m[K In member function ‘[01m[Kvoid BalanceCtrl::solveQP()[m[K’:
+[11.432s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/BalanceCtrl.cpp:149:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kvalue[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[11.432s]   149 |     double [01;35m[Kvalue[m[K = solve_quadprog(G, g0, CE, ce0, CI, ci0, x);
+[11.432s]       |            [01;35m[K^~~~~[m[K
+[13.272s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[13.272s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_StepTest.h:7[m[K,
+[13.272s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_StepTest.cpp:4[m[K:
+[13.272s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[13.272s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[13.272s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[13.272s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[13.559s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[13.559s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Passive.h:7[m[K,
+[13.559s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_Passive.cpp:4[m[K:
+[13.559s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[13.559s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[13.559s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[13.559s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[13.967s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[13.967s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[13.967s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[13.967s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:8[m[K,
+[13.967s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/ControlFrame.h:7[m[K,
+[13.967s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/ControlFrame.cpp:4[m[K:
+[13.967s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[13.967s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[13.967s]   278 |     std::string [01;35m[K_valueName[m[K;
+[13.967s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[13.968s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[13.968s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[13.968s]       |          [01;35m[K^~~~~~~~[m[K
+[13.968s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[13.968s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:7[m[K,
+[13.968s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[13.968s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:8[m[K,
+[13.968s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/ControlFrame.h:7[m[K,
+[13.968s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/ControlFrame.cpp:4[m[K:
+[13.968s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[13.968s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[13.968s]       |     [01;35m[K^~~~~~[m[K
+[14.112s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[14.112s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:8[m[K,
+[14.112s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[14.112s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:8[m[K,
+[14.112s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/ControlFrame.h:7[m[K,
+[14.112s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/ControlFrame.cpp:4[m[K:
+[14.112s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[14.112s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[14.112s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[14.112s]       |                       [01;35m[K~~~~~~^~~[m[K
+[14.396s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[14.396s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_BalanceTest.h:7[m[K,
+[14.396s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_BalanceTest.cpp:4[m[K:
+[14.396s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[14.396s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.397s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[14.397s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[14.478s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[14.478s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_FreeStand.h:7[m[K,
+[14.478s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_FreeStand.cpp:4[m[K:
+[14.478s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[14.478s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.478s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[14.478s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[14.530s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/FeetEndCal.h:7[m[K,
+[14.530s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/GaitGenerator.h:8[m[K,
+[14.531s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/Gait/GaitGenerator.cpp:4[m[K:
+[14.531s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[14.531s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.531s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[14.531s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[14.535s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/Gait/GaitGenerator.cpp:4[m[K:
+[14.535s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/GaitGenerator.h:[m[K In constructor ‘[01m[KGaitGenerator::GaitGenerator(CtrlComponents*)[m[K’:
+[14.535s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/GaitGenerator.h:39:14:[m[K [01;35m[Kwarning: [m[K‘[01m[KGaitGenerator::_contact[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[14.536s]    39 |     VecInt4 *[01;35m[K_contact[m[K;
+[14.536s]       |              [01;35m[K^~~~~~~~[m[K
+[14.536s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/GaitGenerator.h:33:21:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KQuadrupedRobot* GaitGenerator::_robModel[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[14.536s]    33 |     QuadrupedRobot *[01;35m[K_robModel[m[K;
+[14.536s]       |                     [01;35m[K^~~~~~~~~[m[K
+[14.536s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/Gait/GaitGenerator.cpp:6:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[14.536s]     6 | [01;35m[KGaitGenerator[m[K::GaitGenerator(CtrlComponents *ctrlComp)
+[14.536s]       | [01;35m[K^~~~~~~~~~~~~[m[K
+[14.581s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[14.581s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/FSMState.cpp:4[m[K:
+[14.582s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[14.582s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.582s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[14.582s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[14.587s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/FSMState.cpp:4[m[K:
+[14.587s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:[m[K In constructor ‘[01m[KFSMState::FSMState(CtrlComponents*, FSMStateName, std::string)[m[K’:
+[14.587s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:31:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KFSMState::_ctrlComp[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[14.587s]    31 |     CtrlComponents *[01;35m[K_ctrlComp[m[K;
+[14.587s]       |                     [01;35m[K^~~~~~~~~[m[K
+[14.587s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:28:18:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KFSMStateName FSMState::_stateName[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[14.587s]    28 |     FSMStateName [01;35m[K_stateName[m[K;
+[14.587s]       |                  [01;35m[K^~~~~~~~~~[m[K
+[14.587s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/FSMState.cpp:6:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[14.588s]     6 | [01;35m[KFSMState[m[K::FSMState(CtrlComponents *ctrlComp, FSMStateName stateName, std::string stateNameString)
+[14.588s]       | [01;35m[K^~~~~~~~[m[K
+[14.653s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[14.653s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Trotting.h:7[m[K,
+[14.653s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_Trotting.cpp:4[m[K:
+[14.653s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[14.653s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.654s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[14.654s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[14.659s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_Trotting.cpp:4[m[K:
+[14.659s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Trotting.h:[m[K In constructor ‘[01m[KState_Trotting::State_Trotting(CtrlComponents*)[m[K’:
+[14.659s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Trotting.h:63:14:[m[K [01;35m[Kwarning: [m[K‘[01m[KState_Trotting::_contact[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[14.659s]    63 |     VecInt4 *[01;35m[K_contact[m[K;
+[14.659s]       |              [01;35m[K^~~~~~~~[m[K
+[14.659s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Trotting.h:30:21:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KQuadrupedRobot* State_Trotting::_robModel[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[14.659s]    30 |     QuadrupedRobot *[01;35m[K_robModel[m[K;
+[14.659s]       |                     [01;35m[K^~~~~~~~~[m[K
+[14.660s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_Trotting.cpp:7:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[14.660s]     7 | [01;35m[KState_Trotting[m[K::State_Trotting(CtrlComponents *ctrlComp)
+[14.660s]       | [01;35m[K^~~~~~~~~~~~~~[m[K
+[14.672s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[14.672s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:8[m[K,
+[14.672s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/ControlFrame.h:7[m[K,
+[14.672s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/main.cpp:9[m[K:
+[14.672s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[14.672s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.672s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[14.672s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[14.747s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/ControlFrame.h:7[m[K,
+[14.747s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/main.cpp:9[m[K:
+[14.747s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[14.747s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:44:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.747s]    44 |         [01;35m[Kdelete invalid[m[K;
+[14.747s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[14.751s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:45:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_Passive[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.751s]    45 |         [01;35m[Kdelete passive[m[K;
+[14.751s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[14.751s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:46:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_FixedStand[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.751s]    46 |         [01;35m[Kdelete fixedStand[m[K;
+[14.751s]       |         [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[14.751s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:47:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_FreeStand[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.751s]    47 |         [01;35m[Kdelete freeStand[m[K;
+[14.751s]       |         [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[14.752s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:48:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_Trotting[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.752s]    48 |         [01;35m[Kdelete trotting[m[K;
+[14.752s]       |         [01;35m[K^~~~~~~~~~~~~~~[m[K
+[14.752s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:49:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_BalanceTest[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.752s]    49 |         [01;35m[Kdelete balanceTest[m[K;
+[14.752s]       |         [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[14.752s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:50:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_SwingTest[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.752s]    50 |         [01;35m[Kdelete swingTest[m[K;
+[14.752s]       |         [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[14.752s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:51:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_StepTest[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.752s]    51 |         [01;35m[Kdelete stepTest[m[K;
+[14.752s]       |         [01;35m[K^~~~~~~~~~~~~~~[m[K
+[14.752s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:56:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_move_base[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.752s]    56 |         [01;35m[Kdelete moveBase[m[K;
+[14.753s]       |         [01;35m[K^~~~~~~~~~~~~~~[m[K
+[14.753s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[14.753s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_SwingTest.h:7[m[K,
+[14.753s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_SwingTest.cpp:4[m[K:
+[14.753s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[14.753s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[14.753s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[14.753s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[15.017s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[15.017s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_FixedStand.h:7[m[K,
+[15.017s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_FixedStand.cpp:5[m[K:
+[15.017s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[15.017s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.017s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[15.018s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[15.027s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[15.028s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_Trotting.h:7[m[K,
+[15.028s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/State_move_base.h:37[m[K,
+[15.028s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/State_move_base.cpp:47[m[K:
+[15.028s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[15.028s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.028s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[15.028s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[15.225s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[15.225s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:8[m[K,
+[15.226s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/FSM.cpp:4[m[K:
+[15.226s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[15.226s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.226s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[15.226s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[15.238s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/main.cpp:[m[K In function ‘[01m[Kvoid ShutDown(int)[m[K’:
+[15.238s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/main.cpp:31:19:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksig[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[15.241s]    31 | void ShutDown([01;35m[Kint sig[m[K)
+[15.241s]       |               [01;35m[K~~~~^~~[m[K
+[15.312s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/FSM/FSM.cpp:4[m[K:
+[15.312s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[15.312s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:44:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.312s]    44 |         [01;35m[Kdelete invalid[m[K;
+[15.312s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[15.315s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:45:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_Passive[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.315s]    45 |         [01;35m[Kdelete passive[m[K;
+[15.315s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[15.315s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:46:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_FixedStand[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.315s]    46 |         [01;35m[Kdelete fixedStand[m[K;
+[15.315s]       |         [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[15.315s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:47:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_FreeStand[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.315s]    47 |         [01;35m[Kdelete freeStand[m[K;
+[15.315s]       |         [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[15.315s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:48:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_Trotting[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.316s]    48 |         [01;35m[Kdelete trotting[m[K;
+[15.316s]       |         [01;35m[K^~~~~~~~~~~~~~~[m[K
+[15.316s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:49:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_BalanceTest[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.316s]    49 |         [01;35m[Kdelete balanceTest[m[K;
+[15.316s]       |         [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[15.316s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:50:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_SwingTest[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.316s]    50 |         [01;35m[Kdelete swingTest[m[K;
+[15.316s]       |         [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[15.316s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:51:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_StepTest[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.316s]    51 |         [01;35m[Kdelete stepTest[m[K;
+[15.316s]       |         [01;35m[K^~~~~~~~~~~~~~~[m[K
+[15.316s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:56:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_move_base[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.316s]    56 |         [01;35m[Kdelete moveBase[m[K;
+[15.320s]       |         [01;35m[K^~~~~~~~~~~~~~~[m[K
+[15.320s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:9[m[K,
+[15.320s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/unitreeRobot.h:8[m[K,
+[15.320s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:8[m[K,
+[15.320s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:4[m[K:
+[15.320s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[15.320s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[15.320s]   278 |     std::string [01;35m[K_valueName[m[K;
+[15.321s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[15.321s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[15.321s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[15.321s]       |          [01;35m[K^~~~~~~~[m[K
+[15.321s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:9[m[K,
+[15.321s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/unitreeRobot.h:8[m[K,
+[15.321s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:8[m[K,
+[15.321s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:4[m[K:
+[15.321s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[15.321s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[15.321s]       |     [01;35m[K^~~~~~[m[K
+[15.411s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[15.411s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/unitreeRobot.h:8[m[K,
+[15.412s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:8[m[K,
+[15.412s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:4[m[K:
+[15.412s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[15.412s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[15.412s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[15.412s]       |                       [01;35m[K~~~~~~^~~[m[K
+[15.716s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/FeetEndCal.h:7[m[K,
+[15.716s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/Gait/FeetEndCal.cpp:4[m[K:
+[15.716s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[15.716s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[15.716s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[15.716s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[15.720s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/Gait/FeetEndCal.cpp:4[m[K:
+[15.720s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/FeetEndCal.h:[m[K In constructor ‘[01m[KFeetEndCal::FeetEndCal(CtrlComponents*)[m[K’:
+[15.720s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/FeetEndCal.h:17:16:[m[K [01;35m[Kwarning: [m[K‘[01m[KFeetEndCal::_est[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[15.721s]    17 |     Estimator *[01;35m[K_est[m[K;
+[15.721s]       |                [01;35m[K^~~~[m[K
+[15.721s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/Gait/FeetEndCal.h:16:20:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KLowlevelState* FeetEndCal::_lowState[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[15.721s]    16 |     LowlevelState *[01;35m[K_lowState[m[K;
+[15.721s]       |                    [01;35m[K^~~~~~~~~[m[K
+[15.732s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/Gait/FeetEndCal.cpp:6:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[15.732s]     6 | [01;35m[KFeetEndCal[m[K::FeetEndCal(CtrlComponents *ctrlComp)
+[15.732s]       | [01;35m[K^~~~~~~~~~[m[K
+[16.170s] [ 77%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/interface/IOROS.cpp.o[0m
+[16.336s] [ 81%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/interface/IOSDK.cpp.o[0m
+[16.385s] [ 85%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/interface/KeyBoard.cpp.o[0m
+[16.775s] [ 88%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/interface/WirelessHandle.cpp.o[0m
+[16.827s] [ 92%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/quadProgpp/Array.cc.o[0m
+[17.173s] [ 96%] [32mBuilding CXX object CMakeFiles/junior_ctrl.dir/src/quadProgpp/QuadProg++.cc.o[0m
+[17.293s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/KeyBoard.h:14[m[K,
+[17.293s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/interface/KeyBoard.cpp:4[m[K:
+[17.293s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[17.293s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[17.293s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[17.293s]       |                       [01;35m[K~~~~~~^~~[m[K
+[18.213s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSMState.h:10[m[K,
+[18.213s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:8[m[K,
+[18.213s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/ControlFrame.h:7[m[K,
+[18.213s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/ControlFrame.cpp:4[m[K:
+[18.213s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:[m[K In destructor ‘[01m[KCtrlComponents::~CtrlComponents()[m[K’:
+[18.214s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/CtrlComponents.h:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KIOInterface[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[18.214s]    35 |         [01;35m[Kdelete ioInter[m[K;
+[18.214s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[18.254s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/ControlFrame.h:7[m[K,
+[18.254s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/ControlFrame.cpp:4[m[K:
+[18.254s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[18.254s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:44:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[18.254s]    44 |         [01;35m[Kdelete invalid[m[K;
+[18.254s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[18.254s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:45:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_Passive[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[18.254s]    45 |         [01;35m[Kdelete passive[m[K;
+[18.254s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[18.254s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:46:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_FixedStand[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[18.254s]    46 |         [01;35m[Kdelete fixedStand[m[K;
+[18.254s]       |         [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[18.254s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:47:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_FreeStand[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[18.255s]    47 |         [01;35m[Kdelete freeStand[m[K;
+[18.255s]       |         [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[18.255s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:48:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_Trotting[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[18.255s]    48 |         [01;35m[Kdelete trotting[m[K;
+[18.255s]       |         [01;35m[K^~~~~~~~~~~~~~~[m[K
+[18.255s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:49:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_BalanceTest[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[18.255s]    49 |         [01;35m[Kdelete balanceTest[m[K;
+[18.255s]       |         [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[18.255s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:50:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_SwingTest[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[18.255s]    50 |         [01;35m[Kdelete swingTest[m[K;
+[18.255s]       |         [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[18.255s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:51:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_StepTest[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[18.255s]    51 |         [01;35m[Kdelete stepTest[m[K;
+[18.255s]       |         [01;35m[K^~~~~~~~~~~~~~~[m[K
+[18.255s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/FSM/FSM.h:56:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of polymorphic class type ‘[01m[KState_move_base[m[K’ which has non-virtual destructor might cause undefined behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdelete-non-virtual-dtor-Wdelete-non-virtual-dtor]8;;[m[K]
+[18.256s]    56 |         [01;35m[Kdelete moveBase[m[K;
+[18.256s]       |         [01;35m[K^~~~~~~~~~~~~~~[m[K
+[18.329s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/KeyBoard.h:15[m[K,
+[18.329s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/interface/KeyBoard.cpp:4[m[K:
+[18.329s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[18.329s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.329s]   278 |     std::string [01;35m[K_valueName[m[K;
+[18.329s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[18.330s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.330s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[18.330s]       |          [01;35m[K^~~~~~~~[m[K
+[18.330s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/KeyBoard.h:15[m[K,
+[18.330s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/interface/KeyBoard.cpp:4[m[K:
+[18.330s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.330s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[18.330s]       |     [01;35m[K^~~~~~[m[K
+[18.367s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/interface/KeyBoard.cpp:[m[K In member function ‘[01m[Kvirtual void* KeyBoard::run(void*)[m[K’:
+[18.367s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/interface/KeyBoard.cpp:94:27:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.367s]    94 | void* KeyBoard::run([01;35m[Kvoid *arg[m[K){
+[18.367s]       |                     [01;35m[K~~~~~~^~~[m[K
+[18.373s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:[m[K In function ‘[01m[Kdouble quadprogpp::solve_quadprog(quadprogpp::Matrix<double>&, quadprogpp::Vector<double>&, const quadprogpp::Matrix<double>&, const quadprogpp::Vector<double>&, const quadprogpp::Matrix<double>&, const quadprogpp::Vector<double>&, quadprogpp::Vector<double>&)[m[K’:
+[18.373s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:84:25:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.373s]    84 |   register unsigned int [01;35m[Ki[m[K, j, k, l; /* indices */
+[18.373s]       |                         [01;35m[K^[m[K
+[18.373s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:84:28:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.373s]    84 |   register unsigned int i, [01;35m[Kj[m[K, k, l; /* indices */
+[18.373s]       |                            [01;35m[K^[m[K
+[18.373s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:84:31:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.373s]    84 |   register unsigned int i, j, [01;35m[Kk[m[K, l; /* indices */
+[18.373s]       |                               [01;35m[K^[m[K
+[18.373s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:84:34:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.374s]    84 |   register unsigned int i, j, k, [01;35m[Kl[m[K; /* indices */
+[18.374s]       |                                  [01;35m[K^[m[K
+[18.374s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:120:14:[m[K [01;35m[Kwarning: [m[Kaddress requested for ‘[01m[Ki[m[K’, which is declared ‘[01m[Kregister[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wextra-Wextra]8;;[m[K]
+[18.374s]   120 |     c1 += G[i[01;35m[K][m[K[i];
+[18.374s]       |              [01;35m[K^[m[K
+[18.374s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:143:20:[m[K [01;35m[Kwarning: [m[Kaddress requested for ‘[01m[Kj[m[K’, which is declared ‘[01m[Kregister[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wextra-Wextra]8;;[m[K]
+[18.374s]   143 |       J[i][j] = z[j[01;35m[K][m[K;
+[18.374s]       |                    [01;35m[K^[m[K
+[18.374s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:192:10:[m[K [01;35m[Kwarning: [m[Kaddress requested for ‘[01m[Kk[m[K’, which is declared ‘[01m[Kregister[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wextra-Wextra]8;;[m[K]
+[18.374s]   192 |       x[k[01;35m[K][m[K += t2 * z[k];
+[18.374s]       |          [01;35m[K^[m[K
+[18.375s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:351:10:[m[K [01;35m[Kwarning: [m[Kaddress requested for ‘[01m[Kl[m[K’, which is declared ‘[01m[Kregister[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wextra-Wextra]8;;[m[K]
+[18.375s]   351 |     iai[l[01;35m[K][m[K = l;
+[18.376s]       |          [01;35m[K^[m[K
+[18.377s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:[m[K In function ‘[01m[Kvoid quadprogpp::compute_d(quadprogpp::Vector<double>&, const quadprogpp::Matrix<double>&, const quadprogpp::Vector<double>&)[m[K’:
+[18.377s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:449:16:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.377s]   449 |   register int [01;35m[Ki[m[K, j, n = d.size();
+[18.377s]       |                [01;35m[K^[m[K
+[18.377s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:449:19:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.377s]   449 |   register int i, [01;35m[Kj[m[K, n = d.size();
+[18.378s]       |                   [01;35m[K^[m[K
+[18.378s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:449:22:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.378s]   449 |   register int i, j, [01;35m[Kn[m[K = d.size();
+[18.378s]       |                      [01;35m[K^[m[K
+[18.378s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:450:19:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.378s]   450 |   register double [01;35m[Ksum[m[K;
+[18.378s]       |                   [01;35m[K^~~[m[K
+[18.378s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:[m[K In function ‘[01m[Kvoid quadprogpp::update_z(quadprogpp::Vector<double>&, const quadprogpp::Matrix<double>&, const quadprogpp::Vector<double>&, int)[m[K’:
+[18.378s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:464:16:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.378s]   464 |   register int [01;35m[Ki[m[K, j, n = z.size();
+[18.378s]       |                [01;35m[K^[m[K
+[18.378s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:464:19:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.378s]   464 |   register int i, [01;35m[Kj[m[K, n = z.size();
+[18.379s]       |                   [01;35m[K^[m[K
+[18.379s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:464:22:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.379s]   464 |   register int i, j, [01;35m[Kn[m[K = z.size();
+[18.379s]       |                      [01;35m[K^[m[K
+[18.379s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:[m[K In function ‘[01m[Kvoid quadprogpp::update_r(const quadprogpp::Matrix<double>&, quadprogpp::Vector<double>&, const quadprogpp::Vector<double>&, int)[m[K’:
+[18.379s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:477:16:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.379s]   477 |   register int [01;35m[Ki[m[K, j;
+[18.379s]       |                [01;35m[K^[m[K
+[18.379s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:477:19:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.379s]   477 |   register int i, [01;35m[Kj[m[K;
+[18.379s]       |                   [01;35m[K^[m[K
+[18.379s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:478:19:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.380s]   478 |   register double [01;35m[Ksum[m[K;
+[18.380s]       |                   [01;35m[K^~~[m[K
+[18.380s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:[m[K In function ‘[01m[Kbool quadprogpp::add_constraint(quadprogpp::Matrix<double>&, quadprogpp::Matrix<double>&, quadprogpp::Vector<double>&, unsigned int&, double&)[m[K’:
+[18.380s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:496:25:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.380s]   496 |   register unsigned int [01;35m[Ki[m[K, j, k;
+[18.380s]       |                         [01;35m[K^[m[K
+[18.380s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:496:28:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.380s]   496 |   register unsigned int i, [01;35m[Kj[m[K, k;
+[18.380s]       |                            [01;35m[K^[m[K
+[18.380s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:496:31:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.380s]   496 |   register unsigned int i, j, [01;35m[Kk[m[K;
+[18.380s]       |                               [01;35m[K^[m[K
+[18.381s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:514:13:[m[K [01;35m[Kwarning: [m[Kaddress requested for ‘[01m[Kj[m[K’, which is declared ‘[01m[Kregister[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wextra-Wextra]8;;[m[K]
+[18.381s]   514 |     ss = d[j[01;35m[K][m[K;
+[18.381s]       |             [01;35m[K^[m[K
+[18.381s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:532:15:[m[K [01;35m[Kwarning: [m[Kaddress requested for ‘[01m[Kk[m[K’, which is declared ‘[01m[Kregister[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wextra-Wextra]8;;[m[K]
+[18.381s]   532 |       t1 = J[k[01;35m[K][m[K[j - 1];
+[18.381s]       |               [01;35m[K^[m[K
+[18.381s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:544:8:[m[K [01;35m[Kwarning: [m[Kaddress requested for ‘[01m[Ki[m[K’, which is declared ‘[01m[Kregister[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wextra-Wextra]8;;[m[K]
+[18.381s]   544 |     R[i[01;35m[K][m[K[iq - 1] = d[i];
+[18.381s]       |        [01;35m[K^[m[K
+[18.381s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:[m[K In function ‘[01m[Kvoid quadprogpp::delete_constraint(quadprogpp::Matrix<double>&, quadprogpp::Matrix<double>&, quadprogpp::Vector<int>&, quadprogpp::Vector<double>&, unsigned int, int, unsigned int&, int)[m[K’:
+[18.382s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:566:25:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.382s]   566 |   register unsigned int [01;35m[Ki[m[K, j, k, qq = 0; // just to prevent warnings from smart compilers
+[18.382s]       |                         [01;35m[K^[m[K
+[18.382s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:566:28:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.382s]   566 |   register unsigned int i, [01;35m[Kj[m[K, k, qq = 0; // just to prevent warnings from smart compilers
+[18.382s]       |                            [01;35m[K^[m[K
+[18.382s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:566:31:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.382s]   566 |   register unsigned int i, j, [01;35m[Kk[m[K, qq = 0; // just to prevent warnings from smart compilers
+[18.382s]       |                               [01;35m[K^[m[K
+[18.382s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:566:34:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.382s]   566 |   register unsigned int i, j, k, [01;35m[Kqq[m[K = 0; // just to prevent warnings from smart compilers
+[18.382s]       |                                  [01;35m[K^~[m[K
+[18.382s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:572:12:[m[K [01;35m[Kwarning: [m[Kaddress requested for ‘[01m[Ki[m[K’, which is declared ‘[01m[Kregister[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wextra-Wextra]8;;[m[K]
+[18.382s]   572 |     if (A[i[01;35m[K][m[K == l)
+[18.382s]       |            [01;35m[K^[m[K
+[18.383s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:591:12:[m[K [01;35m[Kwarning: [m[Kaddress requested for ‘[01m[Kj[m[K’, which is declared ‘[01m[Kregister[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wextra-Wextra]8;;[m[K]
+[18.383s]   591 |         R[j[01;35m[K][m[K[i] = R[j][i + 1];
+[18.383s]       |            [01;35m[K^[m[K
+[18.383s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:638:15:[m[K [01;35m[Kwarning: [m[Kaddress requested for ‘[01m[Kk[m[K’, which is declared ‘[01m[Kregister[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wextra-Wextra]8;;[m[K]
+[18.383s]   638 |       t1 = J[k[01;35m[K][m[K[j];
+[18.383s]       |               [01;35m[K^[m[K
+[18.383s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:[m[K In function ‘[01m[Kdouble quadprogpp::distance(double, double)[m[K’:
+[18.383s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:648:19:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.383s]   648 |   register double [01;35m[Ka1[m[K, b1, t;
+[18.383s]       |                   [01;35m[K^~[m[K
+[18.383s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:648:23:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.383s]   648 |   register double a1, [01;35m[Kb1[m[K, t;
+[18.383s]       |                       [01;35m[K^~[m[K
+[18.383s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:648:27:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.383s]   648 |   register double a1, b1, [01;35m[Kt[m[K;
+[18.384s]       |                           [01;35m[K^[m[K
+[18.384s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:[m[K In function ‘[01m[Kdouble quadprogpp::scalar_product(const quadprogpp::Vector<double>&, const quadprogpp::Vector<double>&)[m[K’:
+[18.384s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:668:16:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.384s]   668 |   register int [01;35m[Ki[m[K, n = x.size();
+[18.384s]       |                [01;35m[K^[m[K
+[18.384s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:668:19:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.384s]   668 |   register int i, [01;35m[Kn[m[K = x.size();
+[18.384s]       |                   [01;35m[K^[m[K
+[18.384s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:669:19:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.384s]   669 |   register double [01;35m[Ksum[m[K;
+[18.384s]       |                   [01;35m[K^~~[m[K
+[18.384s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:[m[K In function ‘[01m[Kvoid quadprogpp::cholesky_decomposition(quadprogpp::Matrix<double>&)[m[K’:
+[18.384s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:679:16:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.384s]   679 |   register int [01;35m[Ki[m[K, j, k, n = A.nrows();
+[18.385s]       |                [01;35m[K^[m[K
+[18.385s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:679:19:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.385s]   679 |   register int i, [01;35m[Kj[m[K, k, n = A.nrows();
+[18.385s]       |                   [01;35m[K^[m[K
+[18.385s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:679:22:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.385s]   679 |   register int i, j, [01;35m[Kk[m[K, n = A.nrows();
+[18.385s]       |                      [01;35m[K^[m[K
+[18.385s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:679:25:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.385s]   679 |   register int i, j, k, [01;35m[Kn[m[K = A.nrows();
+[18.385s]       |                         [01;35m[K^[m[K
+[18.385s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:680:19:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.385s]   680 |   register double [01;35m[Ksum[m[K;
+[18.385s]       |                   [01;35m[K^~~[m[K
+[18.385s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:[m[K In function ‘[01m[Kvoid quadprogpp::forward_elimination(const quadprogpp::Matrix<double>&, quadprogpp::Vector<double>&, const quadprogpp::Vector<double>&)[m[K’:
+[18.385s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:723:16:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.386s]   723 |   register int [01;35m[Ki[m[K, j, n = L.nrows();
+[18.386s]       |                [01;35m[K^[m[K
+[18.386s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:723:19:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.386s]   723 |   register int i, [01;35m[Kj[m[K, n = L.nrows();
+[18.386s]       |                   [01;35m[K^[m[K
+[18.386s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:723:22:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.386s]   723 |   register int i, j, [01;35m[Kn[m[K = L.nrows();
+[18.386s]       |                      [01;35m[K^[m[K
+[18.386s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:[m[K In function ‘[01m[Kvoid quadprogpp::backward_elimination(const quadprogpp::Matrix<double>&, quadprogpp::Vector<double>&, const quadprogpp::Vector<double>&)[m[K’:
+[18.386s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:737:16:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.386s]   737 |   register int [01;35m[Ki[m[K, j, n = U.nrows();
+[18.386s]       |                [01;35m[K^[m[K
+[18.386s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:737:19:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.386s]   737 |   register int i, [01;35m[Kj[m[K, n = U.nrows();
+[18.387s]       |                   [01;35m[K^[m[K
+[18.387s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/quadProgpp/QuadProg++.cc:737:22:[m[K [01;35m[Kwarning: [m[KISO C++17 does not allow ‘[01m[Kregister[m[K’ storage class specifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wregister-Wregister]8;;[m[K]
+[18.387s]   737 |   register int i, j, [01;35m[Kn[m[K = U.nrows();
+[18.387s]       |                      [01;35m[K^[m[K
+[18.472s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:4[m[K:
+[18.472s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:[m[K In constructor ‘[01m[KEstimator::Estimator(QuadrupedRobot*, LowlevelState*, VecInt4*, Vec4*, double, Vec18, std::string)[m[K’:
+[18.472s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:90:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KEstimator::_robModel[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.472s]    90 |     QuadrupedRobot *[01;35m[K_robModel[m[K;
+[18.472s]       |                     [01;35m[K^~~~~~~~~[m[K
+[18.472s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:89:20:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KLowlevelState* Estimator::_lowState[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.472s]    89 |     LowlevelState* [01;35m[K_lowState[m[K;
+[18.472s]       |                    [01;35m[K^~~~~~~~~[m[K
+[18.472s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:8:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.472s]     8 | [01;35m[KEstimator[m[K::Estimator(QuadrupedRobot *robotModel, LowlevelState* lowState,
+[18.472s]       | [01;35m[K^~~~~~~~~[m[K
+[18.472s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:4[m[K:
+[18.472s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:92:14:[m[K [01;35m[Kwarning: [m[K‘[01m[KEstimator::_contact[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.473s]    92 |     VecInt4 *[01;35m[K_contact[m[K;
+[18.473s]       |              [01;35m[K^~~~~~~~[m[K
+[18.473s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:91:11:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KVec4* Estimator::_phase[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.473s]    91 |     Vec4 *[01;35m[K_phase[m[K;
+[18.473s]       |           [01;35m[K^~~~~~[m[K
+[18.473s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:8:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.473s]     8 | [01;35m[KEstimator[m[K::Estimator(QuadrupedRobot *robotModel, LowlevelState* lowState,
+[18.473s]       | [01;35m[K^~~~~~~~~[m[K
+[18.473s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:4[m[K:
+[18.473s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:93:12:[m[K [01;35m[Kwarning: [m[K‘[01m[KEstimator::_dt[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.473s]    93 |     double [01;35m[K_dt[m[K;
+[18.473s]       |            [01;35m[K^~~[m[K
+[18.473s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:71:11:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KVec18 Estimator::_Qdig[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.474s]    71 |     Vec18 [01;35m[K_Qdig[m[K;                                    // adjustable process noise covariance
+[18.474s]       |           [01;35m[K^~~~~[m[K
+[18.474s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:8:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.474s]     8 | [01;35m[KEstimator[m[K::Estimator(QuadrupedRobot *robotModel, LowlevelState* lowState,
+[18.474s]       | [01;35m[K^~~~~~~~~[m[K
+[18.474s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:4[m[K:
+[18.474s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:[m[K In constructor ‘[01m[KEstimator::Estimator(QuadrupedRobot*, LowlevelState*, VecInt4*, Vec4*, double)[m[K’:
+[18.474s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:90:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KEstimator::_robModel[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.474s]    90 |     QuadrupedRobot *[01;35m[K_robModel[m[K;
+[18.474s]       |                     [01;35m[K^~~~~~~~~[m[K
+[18.474s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:89:20:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KLowlevelState* Estimator::_lowState[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.474s]    89 |     LowlevelState* [01;35m[K_lowState[m[K;
+[18.474s]       |                    [01;35m[K^~~~~~~~~[m[K
+[18.474s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:17:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.474s]    17 | [01;35m[KEstimator[m[K::Estimator(QuadrupedRobot *robotModel, LowlevelState* lowState,
+[18.474s]       | [01;35m[K^~~~~~~~~[m[K
+[18.475s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:4[m[K:
+[18.475s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:92:14:[m[K [01;35m[Kwarning: [m[K‘[01m[KEstimator::_contact[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.475s]    92 |     VecInt4 *[01;35m[K_contact[m[K;
+[18.475s]       |              [01;35m[K^~~~~~~~[m[K
+[18.475s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/control/Estimator.h:91:11:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KVec4* Estimator::_phase[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.475s]    91 |     Vec4 *[01;35m[K_phase[m[K;
+[18.475s]       |           [01;35m[K^~~~~~[m[K
+[18.475s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/control/Estimator.cpp:17:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[18.475s]    17 | [01;35m[KEstimator[m[K::Estimator(QuadrupedRobot *robotModel, LowlevelState* lowState,
+[18.475s]       | [01;35m[K^~~~~~~~~[m[K
+[19.562s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[19.562s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/IOInterface.h:7[m[K,
+[19.563s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/IOROS.h:68[m[K,
+[19.563s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/interface/IOROS.cpp:227[m[K:
+[19.563s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:[m[K In constructor ‘[01m[KAvgCov::AvgCov(unsigned int, std::string, bool, unsigned int, unsigned int, double)[m[K’:
+[19.563s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:278:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KAvgCov::_valueName[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.563s]   278 |     std::string [01;35m[K_valueName[m[K;
+[19.563s]       |                 [01;35m[K^~~~~~~~~~[m[K
+[19.563s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:272:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool AvgCov::_avgOnly[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.563s]   272 |     bool [01;35m[K_avgOnly[m[K;
+[19.563s]       |          [01;35m[K^~~~~~~~[m[K
+[19.563s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelCmd.h:8[m[K,
+[19.563s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/IOInterface.h:7[m[K,
+[19.563s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/IOROS.h:68[m[K,
+[19.563s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/interface/IOROS.cpp:227[m[K:
+[19.563s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/common/mathTools.h:246:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.564s]   246 |     [01;35m[KAvgCov[m[K(unsigned int size, std::string name, bool avgOnly=false, unsigned int showPeriod=1000, unsigned int waitCount=5000, double zoomFactor=10000)
+[19.564s]       |     [01;35m[K^~~~~~[m[K
+[19.602s] In file included from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/message/LowlevelState.h:10[m[K,
+[19.602s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/IOInterface.h:8[m[K,
+[19.602s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/IOROS.h:68[m[K,
+[19.602s]                  from [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/interface/IOROS.cpp:227[m[K:
+[19.602s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:[m[K In member function ‘[01m[Kvirtual void* CmdPanel::run(void*)[m[K’:
+[19.602s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/include/interface/CmdPanel.h:50:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Karg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.602s]    50 |     virtual void* run([01;35m[Kvoid *arg[m[K){return NULL;}
+[19.602s]       |                       [01;35m[K~~~~~~^~~[m[K
+[19.823s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/interface/IOROS.cpp:[m[K In static member function ‘[01m[Kstatic void IOROS::RosShutDown(int)[m[K’:
+[19.823s] [01m[K/home/yingjie/go1_ws/src/unitree_ros2_sim/unitree_guide2/src/interface/IOROS.cpp:236:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksig[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.823s]   236 | void IOROS::RosShutDown([01;35m[Kint sig[m[K){
+[19.823s]       |                         [01;35m[K~~~~^~~[m[K
+[34.809s] [100%] [32m[1mLinking CXX executable junior_ctrl[0m
+[35.038s] [100%] Built target junior_ctrl
+[35.047s] Invoked command in '/home/yingjie/go1_ws/build/unitree_guide2' returned '0': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/yingjie/go1_ws/build/unitree_guide2 -- -j16 -l16
+[35.048s] Invoking command in '/home/yingjie/go1_ws/build/unitree_guide2': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/yingjie/go1_ws/build/unitree_guide2
+[35.054s] -- Install configuration: ""
+[35.054s] -- Execute custom install script
+[35.055s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/lib/unitree_guide2/junior_ctrl
+[35.062s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/ament_index/resource_index/package_run_dependencies/unitree_guide2
+[35.069s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/ament_index/resource_index/parent_prefix_path/unitree_guide2
+[35.076s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/unitree_guide2/environment/ament_prefix_path.sh
+[35.082s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/unitree_guide2/environment/ament_prefix_path.dsv
+[35.088s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/unitree_guide2/environment/path.sh
+[35.094s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/unitree_guide2/environment/path.dsv
+[35.100s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/unitree_guide2/local_setup.bash
+[35.105s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/unitree_guide2/local_setup.sh
+[35.111s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/unitree_guide2/local_setup.zsh
+[35.117s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/unitree_guide2/local_setup.dsv
+[35.123s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/unitree_guide2/package.dsv
+[35.130s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/ament_index/resource_index/packages/unitree_guide2
+[35.136s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/unitree_guide2/cmake/unitree_guide2Config.cmake
+[35.143s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/unitree_guide2/cmake/unitree_guide2Config-version.cmake
+[35.149s] -- Symlinking: /home/yingjie/go1_ws/install/unitree_guide2/share/unitree_guide2/package.xml
+[35.157s] Invoked command in '/home/yingjie/go1_ws/build/unitree_guide2' returned '0': CMAKE_PREFIX_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs:/home/yingjie/go1_ws/install/unitree_guide2:/home/yingjie/go1_ws/install/ros2_unitree_legged_control:/home/yingjie/go1_ws/install/go1_gazebo:/home/yingjie/go1_ws/install/go1_description:/home/yingjie/go1_ws/install/gazebo_ros_pkgs:/home/yingjie/go1_ws/install/gazebo_ros:/home/yingjie/go1_ws/install/gazebo_msgs:/home/yingjie/go1_ws/install/gazebo_dev:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble LD_LIBRARY_PATH=/home/yingjie/go1_ws/install/ros2_unitree_legged_msgs/lib:/home/yingjie/go1_ws/install/ros2_unitree_legged_control/lib:/home/yingjie/go1_ws/install/gazebo_ros/lib:/home/yingjie/go1_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/yingjie/go1_ws/build/unitree_guide2

@@ -1,0 +1,28 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//launch/controllers_go1.launch.py
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//launch/spawn_go1.launch.py
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//launch/start_world.launch.py
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/black_line_world.world
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/building_editor_models/stairs/model.config
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/building_editor_models/stairs/model.sdf
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/green_plane_world.world
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/simple_rooms.world
+-- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/test.world
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/test_latest.world
+-- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo//worlds/yellow_ground_reality.world
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/ament_index/resource_index/package_run_dependencies/go1_gazebo
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/ament_index/resource_index/parent_prefix_path/go1_gazebo
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/environment/path.sh
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/environment/path.dsv
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/local_setup.bash
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/local_setup.sh
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/local_setup.zsh
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/local_setup.dsv
+-- Symlinking: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/package.dsv
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/ament_index/resource_index/packages/go1_gazebo
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/cmake/go1_gazeboConfig.cmake
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/cmake/go1_gazeboConfig-version.cmake
+-- Up-to-date symlink: /home/yingjie/go1_ws/install/go1_gazebo/share/go1_gazebo/package.xml

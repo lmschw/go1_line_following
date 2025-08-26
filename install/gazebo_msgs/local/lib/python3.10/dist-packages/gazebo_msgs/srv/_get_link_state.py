@@ -1,0 +1,1 @@
+/home/yingjie/go1_ws/build/gazebo_msgs/rosidl_generator_py/gazebo_msgs/srv/_get_link_state.py

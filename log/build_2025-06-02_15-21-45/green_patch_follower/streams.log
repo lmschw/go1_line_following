@@ -1,0 +1,24 @@
+[0.577s] Invoking command in '/home/yingjie/go1_ws/build/green_patch_follower': PYTHONPATH=/home/yingjie/go1_ws/build/green_patch_follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yingjie/go1_ws/install/green_patch_follower/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yingjie/go1_ws/build/green_patch_follower/build --no-deps symlink_data
+[0.748s] running develop
+[0.842s] running egg_info
+[0.842s] creating green_patch_follower.egg-info
+[0.842s] writing green_patch_follower.egg-info/PKG-INFO
+[0.842s] writing dependency_links to green_patch_follower.egg-info/dependency_links.txt
+[0.843s] writing entry points to green_patch_follower.egg-info/entry_points.txt
+[0.843s] writing requirements to green_patch_follower.egg-info/requires.txt
+[0.843s] writing top-level names to green_patch_follower.egg-info/top_level.txt
+[0.843s] writing manifest file 'green_patch_follower.egg-info/SOURCES.txt'
+[0.844s] reading manifest file 'green_patch_follower.egg-info/SOURCES.txt'
+[0.844s] writing manifest file 'green_patch_follower.egg-info/SOURCES.txt'
+[0.845s] running build_ext
+[0.845s] Creating /home/yingjie/go1_ws/install/green_patch_follower/lib/python3.10/site-packages/green-patch-follower.egg-link (link to .)
+[0.846s] Installing green_patch_follower script to /home/yingjie/go1_ws/install/green_patch_follower/lib/green_patch_follower
+[0.846s] 
+[0.846s] Installed /home/yingjie/go1_ws/build/green_patch_follower
+[0.846s] running symlink_data
+[0.846s] creating /home/yingjie/go1_ws/install/green_patch_follower/share/ament_index
+[0.846s] creating /home/yingjie/go1_ws/install/green_patch_follower/share/ament_index/resource_index
+[0.846s] creating /home/yingjie/go1_ws/install/green_patch_follower/share/ament_index/resource_index/packages
+[0.846s] symbolically linking /home/yingjie/go1_ws/build/green_patch_follower/resource/green_patch_follower -> /home/yingjie/go1_ws/install/green_patch_follower/share/ament_index/resource_index/packages
+[0.846s] symbolically linking /home/yingjie/go1_ws/build/green_patch_follower/package.xml -> /home/yingjie/go1_ws/install/green_patch_follower/share/green_patch_follower
+[0.876s] Invoked command in '/home/yingjie/go1_ws/build/green_patch_follower' returned '0': PYTHONPATH=/home/yingjie/go1_ws/build/green_patch_follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yingjie/go1_ws/install/green_patch_follower/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yingjie/go1_ws/build/green_patch_follower/build --no-deps symlink_data

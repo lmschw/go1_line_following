@@ -1,0 +1,42 @@
+[0.016s] Invoking command in '/home/yingjie/go1_ws/build/gazebo_dev': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble /usr/bin/cmake /home/yingjie/go1_ws/src/gazebo_ros_pkgs-ros2/gazebo_dev -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yingjie/go1_ws/install/gazebo_dev
+[0.181s] -- The C compiler identification is GNU 11.4.0
+[0.181s] -- The CXX compiler identification is GNU 11.4.0
+[0.181s] -- Detecting C compiler ABI info
+[0.181s] -- Detecting C compiler ABI info - done
+[0.182s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.182s] -- Detecting C compile features
+[0.182s] -- Detecting C compile features - done
+[0.182s] -- Detecting CXX compiler ABI info
+[0.208s] -- Detecting CXX compiler ABI info - done
+[0.212s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.212s] -- Detecting CXX compile features
+[0.213s] -- Detecting CXX compile features - done
+[0.215s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.301s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.351s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.408s] -- Configuring done
+[0.409s] -- Generating done
+[0.410s] -- Build files have been written to: /home/yingjie/go1_ws/build/gazebo_dev
+[0.413s] Invoked command in '/home/yingjie/go1_ws/build/gazebo_dev' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble /usr/bin/cmake /home/yingjie/go1_ws/src/gazebo_ros_pkgs-ros2/gazebo_dev -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yingjie/go1_ws/install/gazebo_dev
+[0.414s] Invoking command in '/home/yingjie/go1_ws/build/gazebo_dev': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble /usr/bin/cmake --build /home/yingjie/go1_ws/build/gazebo_dev -- -j16 -l16
+[0.437s] Invoked command in '/home/yingjie/go1_ws/build/gazebo_dev' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble /usr/bin/cmake --build /home/yingjie/go1_ws/build/gazebo_dev -- -j16 -l16
+[0.444s] Invoking command in '/home/yingjie/go1_ws/build/gazebo_dev': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble /usr/bin/cmake --install /home/yingjie/go1_ws/build/gazebo_dev
+[0.448s] -- Install configuration: ""
+[0.448s] -- Execute custom install script
+[0.448s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/ament_index/resource_index/package_run_dependencies/gazebo_dev
+[0.454s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/ament_index/resource_index/parent_prefix_path/gazebo_dev
+[0.459s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/environment/ament_prefix_path.sh
+[0.464s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/environment/ament_prefix_path.dsv
+[0.470s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/environment/path.sh
+[0.475s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/environment/path.dsv
+[0.481s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/local_setup.bash
+[0.486s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/local_setup.sh
+[0.491s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/local_setup.zsh
+[0.496s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/local_setup.dsv
+[0.502s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/package.dsv
+[0.508s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/ament_index/resource_index/packages/gazebo_dev
+[0.513s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_dev-extras.cmake
+[0.519s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_devConfig.cmake
+[0.525s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_devConfig-version.cmake
+[0.530s] -- Symlinking: /home/yingjie/go1_ws/install/gazebo_dev/share/gazebo_dev/package.xml
+[0.537s] Invoked command in '/home/yingjie/go1_ws/build/gazebo_dev' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yingjie/go1_ws/install/green_patch_follower:/home/yingjie/go1_ws/install/go1_rl_env:/home/yingjie/go1_ws/install/go1_navigation:/opt/ros/humble /usr/bin/cmake --install /home/yingjie/go1_ws/build/gazebo_dev
